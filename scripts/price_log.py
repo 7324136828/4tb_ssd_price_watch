@@ -18,7 +18,7 @@ CSV_PATH = ROOT / "prices.csv"
 
 FIELDS = ["date", "category", "item", "spec", "store", "condition",
           "price_usd", "basis", "source_date", "url"]
-CATEGORIES = ("ssd", "ram", "nvidia_gpu", "amd_gpu", "egpu", "macbook")
+CATEGORIES = ("ram", "nvidia_gpu", "amd_gpu", "egpu", "macbook")
 CONDITIONS = ("new", "used", "refurbished")
 APPROVED_STORES = ("Amazon", "eBay", "Newegg", "Best Buy", "Walmart",
                    "B&H Photo", "Micro Center", "Apple")
@@ -69,8 +69,6 @@ def validate_row(row, run_date=None):
                             f"{run_date or row['date']}")
     except ValueError:
         problems.append("date and source_date must be YYYY-MM-DD")
-    if row["category"] == "ssd" and "TB" not in row["spec"].upper():
-        problems.append("ssd spec must include the capacity, e.g. '4TB TLC'")
     return problems
 
 

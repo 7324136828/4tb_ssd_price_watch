@@ -2,8 +2,8 @@
 """Append one hand-checked price to prices.csv, with the same checks as the tracker.
 
 Use it for prices the automatic tracker cannot log: RTX 4090 / 3090 / 3090 Ti
-and RX 7900 XT (not covered by the source), eBay listings, RAM,
-SSDs and eGPUs.
+and RX 7900 XT (not covered by the source), eBay listings, RAM
+and eGPUs.
 
 Examples:
     python scripts/add_price.py nvidia_gpu "RTX 4090 (MSI Gaming X Trio)" "24GB GDDR6X" \\
@@ -30,7 +30,7 @@ def main(argv=None):
                                  epilog=__doc__.split("\n\n", 1)[1])
     ap.add_argument("category", choices=price_log.CATEGORIES)
     ap.add_argument("item", help='normalized name, e.g. "RTX 4090 (ASUS TUF Gaming OC)"')
-    ap.add_argument("spec", help='e.g. "24GB GDDR6X", "4TB TLC", "1x64GB DDR5-5600 CL46"')
+    ap.add_argument("spec", help='e.g. "24GB GDDR6X", "1x64GB DDR5-5600 CL46"')
     ap.add_argument("store", help=f"one of: {', '.join(price_log.APPROVED_STORES)} "
                     "(a suffix such as ' (third-party seller)' is allowed)")
     ap.add_argument("condition", choices=price_log.CONDITIONS)

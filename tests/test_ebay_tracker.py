@@ -10,7 +10,6 @@ import track_ebay  # noqa: E402
 
 RUN_DATE = "2026-11-16"
 TARGETS = {t["item"]: t for t in track_ebay.targets()}
-SSD = TARGETS["Samsung 990 Pro"]
 RAM = TARGETS["Crucial CT64G56C46S5"]
 
 
@@ -30,30 +29,11 @@ class EbayTrackerTests(unittest.TestCase):
         return track_ebay.reject_reason(target, listing(*args, **kwargs))
 
     def test_good_listings(self):
-        self.assertIsNone(self.reason(SSD, "Samsung 990 PRO 4TB NVMe M.2 2280 SSD MZ-V9P4T0B", 700))
-        self.assertIsNone(self.reason(SSD, "Samsung 990 Pro 4 TB PCIe 4.0 SSD", 500, "3000"))
         self.assertIsNone(self.reason(RAM, "Crucial 64GB DDR5 5600 SODIMM CT64G56C46S5 x1", 900))
+        self.assertIsNone(self.reason(RAM, "Crucial CT64G56C46S5 64GB DDR5 laptop memory", 800, "3000"))
 
-    def test_ssd_rejects(self):
-        cases = {
-            "Samsung 990 PRO 1TB 2TB 4TB NVMe SSD": "more than one capacity",
-            "Samsung 990 PRO 2TB NVMe SSD": "does not say 4TB",
-            "Samsung 990 PRO with Heatsink 4TB SSD": "heatsink",
-            "Samsung 990 PRO 4TB for PS5": "heatsink",
-            "Samsung 990 EVO Plus 4TB NVMe SSD": "does not name the product",
-            "Samsung 990 PRO 4TB EMPTY BOX only": "empty box",
-            "Samsung 990 PRO 4TB SSD for parts not working": "parts",
-        }
-        for title, expected in cases.items():
-            self.assertIn(expected, self.reason(SSD, title, 600), title)
-
-    def test_model_patterns_do_not_cross_match(self):
-        self.assertIsNotNone(self.reason(TARGETS["TeamGroup MP44"], "TeamGroup MP44Q 4TB SSD", 480))
-        self.assertIsNone(self.reason(TARGETS["TeamGroup MP44Q"], "TeamGroup MP44Q 4TB SSD", 480))
-        self.assertIsNotNone(self.reason(TARGETS["TeamGroup T-Force G50"],
-                                         "T-Force G50 EVO 4TB SSD", 480))
-        self.assertIsNone(self.reason(TARGETS["WD Blue SN5100"],
-                                      "SanDisk Optimus 5100 4TB NVMe SSD", 480))
+    def test_no_ssd_targets(self):
+        self.assertFalse([t for t in track_ebay.targets() if t["category"] == "ssd"])
 
     def test_ram_rejects(self):
         for title in ("Crucial 128GB Kit (2x64GB) DDR5 CT64G56C46S5",
@@ -61,28 +41,30 @@ class EbayTrackerTests(unittest.TestCase):
                       "Lot of 4 CT64G56C46S5 64GB DDR5"):
             self.assertIsNotNone(self.reason(RAM, title, 1500), title)
         self.assertIn("does not name", self.reason(RAM, "Crucial 64GB DDR5 5600 SODIMM", 900))
+        self.assertIn("empty box", self.reason(RAM, "Crucial CT64G56C46S5 64GB EMPTY BOX only", 900))
+        self.assertIn("parts", self.reason(RAM, "Crucial CT64G56C46S5 64GB for parts not working", 900))
 
     def test_listing_rules(self):
-        title = "Samsung 990 PRO 4TB SSD"
-        self.assertIn("floor", self.reason(SSD, title, 49.99))
-        self.assertIn("condition", self.reason(SSD, title, 600, "7000"))
-        self.assertEqual(self.reason(SSD, title, 600, buyingOptions=["AUCTION"]), "auction only")
-        self.assertEqual(self.reason(SSD, title, 600, itemLocation={"country": "CN"}),
+        title = "Crucial CT64G56C46S5 64GB DDR5 SODIMM"
+        self.assertIn("floor", self.reason(RAM, title, 49.99))
+        self.assertIn("condition", self.reason(RAM, title, 900, "7000"))
+        self.assertEqual(self.reason(RAM, title, 900, buyingOptions=["AUCTION"]), "auction only")
+        self.assertEqual(self.reason(RAM, title, 900, itemLocation={"country": "CN"}),
                          "not a US listing")
-        foreign = dict(listing(title, 600), price={"value": "600", "currency": "GBP"})
-        self.assertEqual(track_ebay.reject_reason(SSD, foreign), "not priced in USD")
+        foreign = dict(listing(title, 900), price={"value": "900", "currency": "GBP"})
+        self.assertEqual(track_ebay.reject_reason(RAM, foreign), "not priced in USD")
 
     def test_cheapest_and_row(self):
-        row, skipped = track_ebay.cheapest(SSD, [
-            listing("Samsung 990 PRO 1TB 2TB 4TB SSD", 99, "3000", "1"),
-            listing("Samsung 990 PRO 4TB SSD", 560, "2500", "2"),
-            listing("Samsung 990 PRO 4TB SSD open box", 540, "1500", "3"),
+        row, skipped = track_ebay.cheapest(RAM, [
+            listing("Crucial 128GB Kit (2x64GB) CT64G56C46S5", 99, "3000", "1"),
+            listing("Crucial CT64G56C46S5 64GB DDR5", 960, "2500", "2"),
+            listing("Crucial CT64G56C46S5 64GB DDR5 open box", 940, "1500", "3"),
         ], RUN_DATE)
         self.assertEqual(len(skipped), 1)
         self.assertEqual((row["store"], row["condition"], row["price_usd"], row["url"]),
-                         ("eBay", "used", "540.00", "https://www.ebay.com/itm/3"))
+                         ("eBay", "used", "940.00", "https://www.ebay.com/itm/3"))
         self.assertEqual(price_log.validate_row(row, RUN_DATE), [])
-        self.assertEqual(track_ebay.cheapest(SSD, [], RUN_DATE), (None, []))
+        self.assertEqual(track_ebay.cheapest(RAM, [], RUN_DATE), (None, []))
 
     def test_track_with_fake_api(self):
         calls = []

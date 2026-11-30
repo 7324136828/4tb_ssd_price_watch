@@ -7,7 +7,7 @@ while also printing a concise price-change summary in the terminal.
 
 Usage:
     python3 scripts/visualize_prices.py
-    python3 scripts/visualize_prices.py --category ssd
+    python3 scripts/visualize_prices.py --category ram
     python3 scripts/visualize_prices.py --metric pct --no-open
     python3 scripts/visualize_prices.py --terminal
 """
@@ -100,6 +100,8 @@ def load_rows(csv_path):
             for key in ("category", "item", "spec", "store", "condition", "basis", "source_date", "url"):
                 row[key] = (raw.get(key) or "").strip()
             row["category"] = row["category"].lower() or "other"
+            if row["category"] in build_readme.RETIRED_CATEGORIES:
+                continue
             row["condition"] = row["condition"].lower() or "new"
             if row["source_date"] and parse_iso_date(row["source_date"]) is None:
                 row["source_date"] = ""
@@ -163,9 +165,6 @@ def enrich_rows(rows):
                 "same_day_index": sd_idx,
                 "same_day_total": same_day_totals[d_str],
                 "gpu_model": build_readme.gpu_model(cur) if cat in build_readme.GPU_MODELS else "",
-                "is_tlc": build_readme.is_tlc(cur["spec"]),
-                "capacity_tb": build_readme.capacity_tb(cur["spec"]),
-                "is_4tb_ssd": build_readme.is_4tb_ssd(cur),
             })
     return enriched
 
@@ -238,9 +237,6 @@ def build_series_payload(rows):
             "store": store,
             "condition": cond,
             "gpuModel": sample["gpu_model"],
-            "isTlc": any(p["is_tlc"] for p in pts),
-            "is4tbSsd": any(p["is_4tb_ssd"] for p in pts),
-            "capacityTb": max(p["capacity_tb"] for p in pts),
             "color": color,
             "points": [
                 {
@@ -924,21 +920,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <select id="gpuModelSelect"><option value="all">All models</option></select>
     </div>
 
-    <div class="ctrl-group" id="ssdFilterCtrl" style="display:none;">
-      <span class="ctrl-label">SSD Filter</span>
-      <select id="ssdFilterSelect">
-        <option value="all">All SSDs</option>
-        <option value="4tb">4TB+ only</option>
-        <option value="tlc">TLC only</option>
-        <option value="qlc">QLC only</option>
-      </select>
-    </div>
-
     <div class="ctrl-group">
       <input id="searchInput" type="search" placeholder="Filter item or spec..." style="width:185px;">
     </div>
 
-    <label class="check-label"><input type="checkbox" id="dealLineCheck" checked> $450 SSD target</label>
     <label class="check-label"><input type="checkbox" id="maCheck"> 7-day avg</label>
     <label class="check-label"><input type="checkbox" id="labelsCheck" checked> Line labels</label>
     <div class="ctrl-group">
@@ -1030,9 +1015,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     condition: "all",
     store: "all",
     gpuModel: "all",
-    ssdFilter: "all",
     search: "",
-    showDealLine: true,
     showMa: false,
     showLabels: true,
     highlightCount: "6",
@@ -1190,11 +1173,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (state.condition === "used" && s.condition === "new") continue;
       if (state.store !== "all" && s.store !== state.store) continue;
       if (state.gpuModel !== "all" && s.gpuModel !== state.gpuModel) continue;
-      if (s.category === "ssd") {
-        if (state.ssdFilter === "4tb" && !s.is4tbSsd) continue;
-        if (state.ssdFilter === "tlc" && !s.isTlc) continue;
-        if (state.ssdFilter === "qlc" && !/\bqlc\b/i.test(s.spec)) continue;
-      }
       if (q && !(s.item.toLowerCase().includes(q) || s.spec.toLowerCase().includes(q) || s.store.toLowerCase().includes(q))) {
         continue;
       }
@@ -1235,20 +1213,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
 
   function buildEnvelopeSeries(filtered) {
-    // Group by category (or GPU model / SSD tier), computing cheapest price per day.
+    // Group by category (or GPU model), computing cheapest price per day.
     const groups = new Map();
     for (const s of filtered) {
       let groupKey = s.category;
       let groupLabel = `${s.categoryLabel}: Cheapest`;
-      if (s.category === "ssd") {
-        if (s.is4tbSsd) {
-          groupKey = s.isTlc ? "ssd_4tb_tlc" : "ssd_4tb_any";
-          groupLabel = s.isTlc ? "SSDs: Cheapest 4TB TLC" : "SSDs: Cheapest 4TB (Other/QLC)";
-        } else {
-          groupKey = "ssd_other";
-          groupLabel = "SSDs: Cheapest (Other / 2TB)";
-        }
-      } else if (s.gpuModel) {
+      if (s.gpuModel) {
         groupKey = `${s.category}::${s.gpuModel}`;
         groupLabel = `${s.gpuModel}: Cheapest`;
       }
@@ -1262,8 +1232,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           store: "Best store",
           condition: state.condition === "used" ? "used" : "all",
           gpuModel: s.gpuModel,
-          isTlc: s.isTlc,
-          is4tbSsd: s.is4tbSsd,
           color: s.color,
           byDay: new Map(),
         });
@@ -1400,7 +1368,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="kpi-card">
         <div class="kpi-label">Active DEAL Flags 🔥</div>
         <div class="kpi-value" style="color:${activeDeals.length ? 'var(--warn)' : 'var(--text)'}">${activeDeals.length}</div>
-        <div class="kpi-sub">${activeDeals.length ? escapeHtml(activeDeals.map(d => d.item).join(", ")) : "Target: 4TB TLC ≤ " + fmtMoney(META.dealPriceSsd)}</div>
+        <div class="kpi-sub">${activeDeals.length ? escapeHtml(activeDeals.map(d => d.item).join(", ")) : `≥${META.dealDropPct}% drop or all-time low`}</div>
       </div>
     `;
   }
@@ -1408,10 +1376,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   function updateControlVisibility(filtered) {
     const hasGpu = state.category === "nvidia_gpu" || state.category === "amd_gpu" ||
       (state.category === "all" && ALL_SERIES.some(s => Boolean(s.gpuModel)));
-    const hasSsd = state.category === "ssd" || (state.category === "all" && ALL_SERIES.some(s => s.category === "ssd"));
 
     document.getElementById("gpuModelCtrl").style.display = hasGpu ? "inline-flex" : "none";
-    document.getElementById("ssdFilterCtrl").style.display = hasSsd ? "inline-flex" : "none";
     document.getElementById("scaleCtrl").style.display = state.metric === "pct" ? "none" : "inline-flex";
     document.getElementById("resetFocusBtn").style.display =
       (state.focusedId || state.hiddenIds.size > 0 || state.pinnedIds.size > 0) ? "inline-block" : "none";
@@ -1684,9 +1650,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       }
 
       let rawYVals = allPts.map(a => a.pt.yVal);
-      const showDealTarget = !isPct && state.showDealLine &&
-        plotted.some(g => g.series.category === "ssd");
-      if (showDealTarget) rawYVals.push(META.dealPriceSsd);
       if (isPct) rawYVals.push(0);
 
       let yTicks, yMin, yMax, yToPx;
@@ -1799,20 +1762,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           x1: margin.left, y1: y0, x2: margin.left + plotW, y2: y0,
           stroke: "var(--muted)", "stroke-width": 1.3, "stroke-dasharray": "5 4",
         });
-      }
-
-      // $450 SSD DEAL target reference line
-      if (showDealTarget && META.dealPriceSsd >= yMin * 0.95 && META.dealPriceSsd <= yMax * 1.05) {
-        const yd = yToPx(META.dealPriceSsd);
-        addEl("line", {
-          x1: margin.left, y1: yd, x2: margin.left + plotW, y2: yd,
-          stroke: "var(--warn)", "stroke-width": 1.5, "stroke-dasharray": "6 4",
-        });
-        addEl("text", {
-          x: margin.left + 8, y: yd - 6,
-          fill: "var(--warn)", "font-size": 11, "font-weight": 700,
-          stroke: "var(--surface)", "stroke-width": 3, "paint-order": "stroke",
-        }, svg, `DEAL target ≤ ${fmtMoney(META.dealPriceSsd)} (4TB TLC SSD)`);
       }
 
       // Axes frame
@@ -2220,7 +2169,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     subtitleEl.textContent = `${META.csvName} · ${ALL_SERIES.length} tracked series · Generated ${META.generatedAt}`;
 
     if (state.category === "all" && state.metric !== "pct") {
-      // Per-category small multiples so SSDs ($475) and RTX 5090 ($7,450) each keep a readable Y-axis.
+      // Per-category small multiples so RAM ($1,200) and RTX 5090 ($7,450) each keep a readable Y-axis.
       const byCat = new Map();
       for (const s of activeSeries) {
         if (!byCat.has(s.category)) byCat.set(s.category, []);
@@ -2316,9 +2265,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   document.getElementById("condSelect").addEventListener("change", e => { state.condition = e.target.value; render(); });
   document.getElementById("storeSelect").addEventListener("change", e => { state.store = e.target.value; render(); });
   document.getElementById("gpuModelSelect").addEventListener("change", e => { state.gpuModel = e.target.value; render(); });
-  document.getElementById("ssdFilterSelect").addEventListener("change", e => { state.ssdFilter = e.target.value; render(); });
   document.getElementById("searchInput").addEventListener("input", e => { state.search = e.target.value; render(); });
-  document.getElementById("dealLineCheck").addEventListener("change", e => { state.showDealLine = e.target.checked; render(); });
   document.getElementById("maCheck").addEventListener("change", e => { state.showMa = e.target.checked; render(); });
   document.getElementById("labelsCheck").addEventListener("change", e => { state.showLabels = e.target.checked; render(); });
   document.getElementById("highlightSelect").addEventListener("change", e => { state.highlightCount = e.target.value; render(); });
@@ -2346,7 +2293,6 @@ def render_html(csv_path, cats, series_list, initial_metric="price"):
         "meta": {
             "csvName": csv_path.name,
             "generatedAt": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
-            "dealPriceSsd": build_readme.DEAL_PRICE,
             "dealDropPct": build_readme.DEAL_DROP * 100,
             "atlMinDays": build_readme.ATL_MIN_DAYS,
             "categories": build_readme.CATEGORIES,
@@ -2397,7 +2343,7 @@ def build_arg_parser():
     parser.add_argument(
         "--category",
         default="all",
-        help="Filter to a category (ssd, ram, nvidia_gpu, amd_gpu, egpu, macbook, or all).",
+        help="Filter to a category (ram, nvidia_gpu, amd_gpu, egpu, macbook, or all).",
     )
     parser.add_argument(
         "--item",

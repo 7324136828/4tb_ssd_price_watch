@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Track eBay listings for SSDs, RAM modules and MacBooks and append rows to prices.csv.
+"""Track eBay listings for RAM modules and MacBooks and append rows to prices.csv.
 
 Source: the official eBay Browse API (item_summary/search), a direct store
 check. For every tracked item the script logs the cheapest qualifying New
@@ -14,11 +14,8 @@ Put the production App ID and Cert ID in these environment variables:
 Rules applied (see claude.md):
   * US listings, Buy It Now only (an auction's current bid is not a price),
     priced in USD. Search results only contain listings that can be bought now.
-  * The title must name the exact product: the part number for RAM, the model
-    and "4TB" for SSDs. Listings that also name another capacity (a
-    multi-variation listing whose low price belongs to a smaller drive),
-    heatsink / PS5 editions, kits, lots, empty boxes and for-parts items are
-    skipped.
+  * RAM: the title must name the exact part number. Kits, multi-module and
+    ECC listings, lots, empty boxes and for-parts items are skipped.
   * MacBooks: the title must name exactly one screen size, chip and memory
     size, and they must match the tracked configuration. Locked, damaged and
     parts listings are skipped. The storage in the title goes in spec.
@@ -27,12 +24,12 @@ Rules applied (see claude.md):
   * eBay condition "New" is logged as new, the refurbished grades as
     refurbished, and open box / used grades as used.
 
-To track another product, add it to SSDS, RAM_MODULES or MACBOOKS.
+To track another product, add it to RAM_MODULES or MACBOOKS.
 
 Usage:
     python scripts/track_ebay.py                    # dry run: print what would be logged
     python scripts/track_ebay.py --write            # append new rows to prices.csv
-    python scripts/track_ebay.py --category ram     # only RAM (or: ssd, macbook)
+    python scripts/track_ebay.py --category ram     # only RAM (or: macbook)
 """
 import argparse
 import base64
@@ -73,26 +70,8 @@ CONDITION_GROUPS = (
 )
 
 # Prices below these are treated as scams or mislabeled listings.
-MIN_PRICE = {"ssd": 150.00, "ram": 250.00, "macbook": 900.00}
+MIN_PRICE = {"ram": 250.00, "macbook": 900.00}
 
-# item (as used in prices.csv), spec, search query, regex the title must match.
-SSDS = [
-    ("Lexar NM790", "4TB TLC", "Lexar NM790 4TB", r"\bNM790\b"),
-    ("TeamGroup MP44", "4TB TLC", "TeamGroup MP44 4TB", r"\bMP44\b(?!\s*[A-Z])"),
-    ("TeamGroup MP44Q", "4TB QLC", "TeamGroup MP44Q 4TB", r"\bMP44Q\b"),
-    ("TeamGroup T-Force G50", "4TB TLC", "T-Force G50 4TB", r"\bG50\b(?!\s*EVO)"),
-    ("WD Black SN7100", "4TB TLC", "SN7100 4TB", r"\bSN7100\b|\bGX\s*7100\b"),
-    ("WD Black SN850X", "4TB TLC", "SN850X 4TB", r"\bSN850X\b|\b850X\b"),
-    ("WD Blue SN5000", "4TB QLC", "WD Blue SN5000 4TB", r"\bSN5000\b"),
-    ("WD Blue SN5100", "4TB QLC", "SN5100 4TB", r"\bSN5100\b|\bOptimus\s*5100\b"),
-    ("Samsung 990 EVO Plus", "4TB TLC", "Samsung 990 EVO Plus 4TB", r"\b990\s*EVO\s*Plus\b"),
-    ("Samsung 990 Pro", "4TB TLC", "Samsung 990 Pro 4TB", r"\b990\s*PRO\b"),
-    ("Crucial T500", "4TB TLC", "Crucial T500 4TB", r"\bT500\b"),
-    ("Crucial P310", "4TB QLC", "Crucial P310 4TB", r"\bP310\b"),
-    ("Kingston KC3000", "4TB TLC", "Kingston KC3000 4TB", r"\bKC3000\b"),
-    ("Silicon Power UD90", "4TB TLC (some batches reported QLC)", "Silicon Power UD90 4TB",
-     r"\bUD90\b"),
-]
 # item, spec, part number (searched for, and required in the title).
 RAM_MODULES = [
     ("Crucial CT64G56C46S5", "1x64GB DDR5-5600 CL46", "CT64G56C46S5"),
@@ -116,12 +95,9 @@ JUNK_RE = re.compile(
     r"\b(for parts|not working|broken|faulty|untested|as[- ]is|read (the )?description|"
     r"empty box|box only|no (ssd|drive)|lot of|bulk lot|\d+\s*(pcs|pack|lot)\b|"
     r"enclosure|adapter|caddy)", re.IGNORECASE)
-SSD_REJECT_RE = re.compile(r"\b(heat\s*-?\s*sink|heat\s*spreader|PS5|external|portable)\b",
-                           re.IGNORECASE)
 RAM_REJECT_RE = re.compile(
     r"(\b\d\s*x\s*\d+\s*GB\b|\b\d+\s*GB\s*x\s*[2-9]\b|\(\s*[2-9]\s*x|\bkit\b|\bpair\b|"
     r"\b128\s*GB\b|\bECC\b|\bregistered\b|\bRDIMM\b|\bUDIMM\b)", re.IGNORECASE)
-CAPACITY_RE = re.compile(r"(?<![\d.])(\d+(?:\.\d+)?)\s*(TB|GB)\b", re.IGNORECASE)
 
 
 def targets(category=None):
@@ -131,10 +107,6 @@ def targets(category=None):
     read the configuration from each listing title instead.
     """
     out = []
-    if category in (None, "ssd"):
-        for item, spec, query, pattern in SSDS:
-            out.append({"category": "ssd", "item": item, "spec": spec, "query": query,
-                        "title_re": re.compile(pattern, re.IGNORECASE)})
     if category in (None, "ram"):
         for item, spec, part in RAM_MODULES:
             out.append({"category": "ram", "item": item, "spec": spec, "query": part,
@@ -178,14 +150,6 @@ def reject_reason(target, listing):
     if target["category"] == "macbook":
         if MACBOOK_REJECT_RE.search(title):
             return "locked or damaged listing"
-    elif target["category"] == "ssd":
-        sizes = {f"{float(n):g}{u.upper()}" for n, u in CAPACITY_RE.findall(title)}
-        if "4TB" not in sizes:
-            return "title does not say 4TB"
-        if sizes - {"4TB"}:
-            return "title names more than one capacity"
-        if SSD_REJECT_RE.search(title):
-            return "heatsink, PS5 or external drive"
     else:
         if RAM_REJECT_RE.search(title):
             return "kit, multi-module or ECC listing"
@@ -269,7 +233,7 @@ def track(run_date, token, category=None, request=_request, pause=0.5):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--write", action="store_true", help="append qualifying rows to prices.csv")
-    ap.add_argument("--category", choices=("ssd", "ram", "macbook"), help="check only this category")
+    ap.add_argument("--category", choices=("ram", "macbook"), help="check only this category")
     ap.add_argument("--date", default=dt.date.today().isoformat(),
                     help="run date YYYY-MM-DD (default: today)")
     ap.add_argument("--csv", default=str(price_log.CSV_PATH), help="path to prices.csv")

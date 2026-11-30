@@ -30,7 +30,7 @@ would have nothing to delete.
 The only code that calls eBay is `scripts/track_ebay.py`.
 
 * **Public data only.** It calls the Browse API (`item_summary/search`) to
-  find the cheapest Buy It Now listing of each tracked SSD, RAM module and
+  find the cheapest Buy It Now listing of each tracked RAM module and
   MacBook.
 * **Application token only.** It uses the client-credentials grant with the
   scope `https://api.ebay.com/oauth/api_scope`. No eBay user signs in, and no
@@ -44,9 +44,9 @@ What is saved for each eBay listing is one row in `prices.csv`:
 | Column | Value for an eBay row |
 |---|---|
 | `date` | Run date |
-| `category` | `ssd`, `ram` or `macbook` |
+| `category` | `ram` or `macbook` (older rows: `ssd`) |
 | `item` | The tracked product name from the script's own list |
-| `spec` | Product spec (capacity, memory, flash type) |
+| `spec` | Product spec (memory, storage, speed) |
 | `store` | The fixed text `eBay` |
 | `condition` | `new`, `used` or `refurbished` |
 | `price_usd` | Listing price |

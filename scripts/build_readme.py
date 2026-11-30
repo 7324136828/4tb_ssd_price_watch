@@ -6,7 +6,8 @@ Text outside the markers is left alone. Uses only the standard library.
 
 prices.csv columns:
     date,category,item,spec,store,condition,price_usd,basis,source_date,url
-category is one of ssd, ram, nvidia_gpu, amd_gpu, egpu, macbook.
+category is one of ram, nvidia_gpu, amd_gpu, egpu, macbook. Rows in a retired
+category (ssd) stay in prices.csv as history but are left out of the dashboard.
 """
 import csv
 import math
@@ -21,19 +22,21 @@ README_PATH = ROOT / "README.md"
 START = "<!-- PRICES:START -->"
 END = "<!-- PRICES:END -->"
 
-DEAL_PRICE = 450.0      # ssd only: new 4TB TLC at or below this price
 DEAL_DROP = 0.10        # any category: at least 10% below the previous price
 ATL_MIN_DAYS = 7        # any category: all-time-low rule needs this many days of history
 
 # category -> (section heading, singular noun used in sentences)
 CATEGORIES = {
-    "ssd": ("SSDs", "SSD"),
     "ram": ("RAM", "64GB DDR5 SO-DIMM"),
     "nvidia_gpu": ("NVIDIA GPUs", "NVIDIA GPU"),
     "amd_gpu": ("AMD GPUs", "AMD GPU"),
     "egpu": ("eGPUs", "eGPU"),
     "macbook": ("MacBooks", "high-memory MacBook"),
 }
+
+# Categories that are no longer tracked. Their old rows stay in prices.csv but
+# are not shown in the README or the dashboard.
+RETIRED_CATEGORIES = {"ssd"}
 
 
 def cat_names(cat):
@@ -82,6 +85,8 @@ def load_rows():
             for k in ("date", "category", "item", "spec", "store", "condition", "basis", "url"):
                 r[k] = (r.get(k) or "").strip()
             r["category"] = r["category"].lower()
+            if r["category"] in RETIRED_CATEGORIES:
+                continue
             rows.append(r)
     return rows
 
@@ -92,23 +97,6 @@ def money(x):
 
 def esc(s):
     return (s or "").replace("|", "\\|")
-
-
-def is_tlc(spec):
-    return re.search(r"\bTLC\b", spec or "", re.IGNORECASE) is not None
-
-
-def capacity_tb(spec):
-    """Capacity in TB parsed from the spec text (e.g. '4TB TLC', '2 TB'), or 0."""
-    m = re.search(r"(\d+(?:\.\d+)?)\s*TB\b", spec or "", re.IGNORECASE)
-    if m:
-        return float(m.group(1))
-    m = re.search(r"(\d+(?:\.\d+)?)\s*GB\b", spec or "", re.IGNORECASE)
-    return float(m.group(1)) / 1000 if m else 0.0
-
-
-def is_4tb_ssd(r):
-    return r["category"] == "ssd" and capacity_tb(r["spec"]) >= 4
 
 
 def series_key(r):
@@ -136,9 +124,6 @@ def category_order(rows):
 def deal_reasons(cur, prev, earlier_item_prices, history_days):
     """Why the latest row of a series is a DEAL (empty list = not a deal)."""
     reasons = []
-    if (cur["category"] == "ssd" and cur["condition"] == "new" and is_tlc(cur["spec"])
-            and capacity_tb(cur["spec"]) >= 4 and cur["price"] <= DEAL_PRICE):
-        reasons.append(f"4TB TLC ≤ {money(DEAL_PRICE)}")
     if prev is not None and cur["price"] <= prev["price"] * (1 - DEAL_DROP):
         reasons.append(f"≥{DEAL_DROP:.0%} drop")
     if (history_days >= ATL_MIN_DAYS and earlier_item_prices
@@ -260,7 +245,6 @@ def build_category(out, cat, rows, history, latest, latest_date):
     name, noun = cat_names(cat)
     cat_rows = [r for r in rows if r["category"] == cat]
     cat_latest = [t for t in latest if t["row"]["category"] == cat]
-    ssd = cat == "ssd"
     gpu = cat in GPU_MODELS
     if gpu:  # group the table by model, cheapest first within each model
         order = {m: i for i, m in enumerate(model_order(cat, [gpu_model(t["row"]) for t in cat_latest]))}
@@ -269,32 +253,28 @@ def build_category(out, cat, rows, history, latest, latest_date):
     out.append(f"### {name}")
     out.append("")
 
-    # Callout: cheapest new price on the latest check (4TB, preferring TLC, for SSDs).
+    # Callout: cheapest new price on the latest check.
     today_new = [t["row"] for t in cat_latest
-                 if t["row"]["date"] == latest_date and t["row"]["condition"] == "new"
-                 and (not ssd or is_4tb_ssd(t["row"]))]
-    tlc_today = [r for r in today_new if is_tlc(r["spec"])] if ssd else []
-    pool = tlc_today or today_new
-    what = ("new 4TB " + ("TLC " if tlc_today else "") + "SSD") if ssd else f"new {noun}"
-    if pool:
-        b = min(pool, key=lambda r: r["price"])
-        out.append(f"> **Cheapest {what} on {latest_date}:** {esc(b['item'])} "
+                 if t["row"]["date"] == latest_date and t["row"]["condition"] == "new"]
+    if today_new:
+        b = min(today_new, key=lambda r: r["price"])
+        out.append(f"> **Cheapest new {noun} on {latest_date}:** {esc(b['item'])} "
                    f"({esc(b['spec'])}) at **{money(b['price'])}** ({esc(b['store'])}) — "
                    f"[source]({b['url']})")
     else:
-        out.append(f"> No new {'4TB SSD' if ssd else noun} price was found on {latest_date}.")
+        out.append(f"> No new {noun} price was found on {latest_date}.")
     out.append("")
 
     # Chart: cheapest new price per day.
     by_day = defaultdict(list)
     for r in cat_rows:
-        if r["condition"] == "new" and (not ssd or is_4tb_ssd(r)):
+        if r["condition"] == "new":
             by_day[r["date"]].append(r["price"])
     days = sorted(by_day)[-60:]
     if gpu:
         build_gpu_models(out, cat, cat_rows, cat_latest)
     elif days:
-        label = "new 4TB SSD" if ssd else f"new {noun}"
+        label = f"new {noun}"
         chart(out, f"Cheapest {label} price over time",
               f"Lowest {label} price per day (USD)",
               [d[5:] for d in days], [min(by_day[d]) for d in days], "line")
@@ -303,7 +283,7 @@ def build_category(out, cat, rows, history, latest, latest_date):
     best_per_item = {}
     for t in cat_latest:
         cur = t["row"]
-        if cur["condition"] != "new" or (ssd and not is_4tb_ssd(cur)):
+        if cur["condition"] != "new":
             continue
         if cur["item"] not in best_per_item or cur["price"] < best_per_item[cur["item"]]["price"]:
             best_per_item[cur["item"]] = cur
@@ -382,8 +362,7 @@ def build(rows):
     out.append("|---|--:|---|")
     for cat in cats:
         todays = [r for r in rows if r["category"] == cat and r["date"] == latest_date]
-        new = [r for r in todays if r["condition"] == "new"
-               and (cat != "ssd" or is_4tb_ssd(r))]
+        new = [r for r in todays if r["condition"] == "new"]
         cheapest = min(new, key=lambda r: r["price"]) if new else None
         out.append(f"| {esc(cat_names(cat)[0])} | {len(todays)} | "
                    + (f"{esc(cheapest['item'])} — {money(cheapest['price'])} "
@@ -393,8 +372,7 @@ def build(rows):
     for cat in cats:
         build_category(out, cat, rows, history, latest, latest_date)
 
-    out.append(f"🔥 = DEAL: a new 4TB TLC SSD at {money(DEAL_PRICE)} or less (SSDs only); "
-               f"or, in any category, a price at least {DEAL_DROP:.0%} below the previous "
+    out.append(f"🔥 = DEAL: a price at least {DEAL_DROP:.0%} below the previous "
                f"logged price for the same item, store and condition, or strictly below every "
                f"earlier price for that item and condition once prices.csv has at least "
                f"{ATL_MIN_DAYS} days of history. Change is against the previous logged price "
