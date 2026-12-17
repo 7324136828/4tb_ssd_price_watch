@@ -59,30 +59,30 @@ Run the tests with `python3 -m unittest discover tests`.
 ## Dashboard
 
 <!-- PRICES:START -->
-**Last check:** 2026-12-16 &nbsp;·&nbsp; **Prices logged:** 1909 &nbsp;·&nbsp; **Items tracked with prices:** 102 across 5 categories
+**Last check:** 2026-12-17 &nbsp;·&nbsp; **Prices logged:** 1972 &nbsp;·&nbsp; **Items tracked with prices:** 104 across 5 categories
 
-> 🔥 **DEAL:** MacBook Pro 16 M2 Max 96GB $2,388.60 at eBay (≥10% drop); MacBook Pro 16 M3 Max 96GB $2,924.10 at eBay (≥10% drop); MacBook Pro 16 M5 Pro 64GB $3,999.00 at Amazon (third-party seller) (≥10% drop, all-time low); MacBook Pro 16 M4 Max 128GB $4,499.00 at eBay (≥10% drop); MacBook Pro 16 M5 Max 64GB $4,589.00 at Apple (Certified Refurbished) (≥10% drop); MacBook Pro 14 M5 Max 128GB $5,400.00 at eBay (≥10% drop, all-time low); MacBook Pro 16 M5 Max 128GB $5,949.00 at Apple (Certified Refurbished) (≥10% drop); RTX 4090 $3,500.00 at Amazon (all-time low)
+> 🔥 **DEAL:** MacBook Pro 14 M3 Max 96GB $2,696.07 at eBay (all-time low); MacBook Pro 14 M3 Max 64GB $3,599.99 at eBay (all-time low)
 
 | Category | Latest-check rows | Cheapest new on latest check |
 |---|--:|---|
-| RAM | 3 | Crucial CT64G56C46S5 — $1,149.99 (eBay) |
-| NVIDIA GPUs | 6 | RTX 3090 — $1,920.00 (Amazon) |
+| RAM | 4 | Crucial CT64G56C46S5 — $1,149.99 (eBay) |
+| NVIDIA GPUs | 6 | RTX 3090 — $1,915.00 (Amazon) |
 | AMD GPUs | 9 | RX 9070 (GIGABYTE Gaming) — $879.99 (Newegg) |
 | eGPUs | 0 | — |
-| MacBooks | 44 | MacBook Pro 14 M5 Pro 48GB — $3,249.00 (Amazon (third-party seller)) |
+| MacBooks | 44 | MacBook Pro 14 M5 Pro 48GB — $3,099.00 (Amazon (third-party seller)) |
 
 ### RAM
 
-> **Cheapest new 64GB DDR5 SO-DIMM on 2026-12-16:** Crucial CT64G56C46S5 (1x64GB DDR5-5600 CL46) at **$1,149.99** (eBay) — [source](https://www.ebay.com/itm/327101326046)
+> **Cheapest new 64GB DDR5 SO-DIMM on 2026-12-17:** Crucial CT64G56C46S5 (1x64GB DDR5-5600 CL46) at **$1,149.99** (eBay) — [source](https://www.ebay.com/itm/327101326046)
 
 #### Cheapest new 64GB DDR5 SO-DIMM price over time
 
 ```mermaid
 xychart-beta
     title "Lowest new 64GB DDR5 SO-DIMM price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 970 --> 1230
-    line [1199.89, 1199.89, 1199.89, 1000.00, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99]
+    line [1199.89, 1199.89, 1199.89, 1000.00, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99, 1149.99]
 ```
 
 #### Latest price by item (new, cheapest store)
@@ -99,19 +99,20 @@ xychart-beta
 
 | Item | Spec | Store | Condition | Price | Change | As of | Basis | Link |
 |---|---|---|---|--:|--:|---|---|---|
-| Crucial CT64G56C46S5 | 1x64GB DDR5-5600 CL46 | eBay | new | **$1,149.99** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/327101326046) |
-| Crucial CT64G56C46S5 | 1x64GB DDR5-5600 CL46 | eBay | used | **$1,149.99** | — | 2026-12-15 | direct | [link](https://www.ebay.com/itm/227312572866) |
-| Crucial CT64G56C46S5 | 1x64GB DDR5-5600 CL46 | Amazon (third-party seller) | new | **$1,399.17** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0DSQWZ5G2) |
-| G.Skill F5-5600S4645A64GX1-RS | 1x64GB DDR5-5600 CL46 | Amazon (third-party seller) | new | **$2,159.99** | 🔺 $160.00 | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0G7RLK95V) |
+| Crucial CT64G56C46S5 | 1x64GB DDR5-5600 CL46 | eBay | new | **$1,149.99** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/327101326046) |
+| Crucial CT64G56C46S5 | 1x64GB DDR5-5600 CL46 | eBay | used | **$1,149.99** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/227312572866) |
+| Crucial CT64G56C46S5 | 1x64GB DDR5-5600 CL46 | Amazon (third-party seller) | new | **$1,399.17** | — | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0DSQWZ5G2) |
+| G.Skill F5-5600S4645A64GX1-RS | 1x64GB DDR5-5600 CL46 | Amazon (third-party seller) | new | **$2,159.99** | — | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0G7RLK95V) |
 
 <details>
 <summary><b>RAM: price history</b></summary>
 
 ##### Crucial CT64G56C46S5 — Amazon (third-party seller) (new)
-Low $1,199.37 · High $1,399.37 · 31 entries
+Low $1,199.37 · High $1,399.37 · 32 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,399.17](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
 | 2026-12-16 | [$1,399.17](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
 | 2026-12-15 | [$1,399.17](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
 | 2026-12-14 | [$1,399.17](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
@@ -141,13 +142,13 @@ Low $1,199.37 · High $1,399.37 · 31 entries
 | 2026-11-19 | [$1,199.89](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
 | 2026-11-18 | [$1,199.89](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
 | 2026-11-17 | [$1,199.89](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
-| 2026-11-16 | [$1,199.89](https://www.amazon.com/dp/B0DSQWZ5G2) | direct |
 
 ##### Crucial CT64G56C46S5 — eBay (new)
-Low $1,000.00 · High $1,149.99 · 29 entries
+Low $1,000.00 · High $1,149.99 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,149.99](https://www.ebay.com/itm/327101326046) | direct |
 | 2026-12-16 | [$1,149.99](https://www.ebay.com/itm/327101326046) | direct |
 | 2026-12-15 | [$1,149.99](https://www.ebay.com/itm/327101326046) | direct |
 | 2026-12-14 | [$1,149.99](https://www.ebay.com/itm/327101326046) | direct |
@@ -179,10 +180,11 @@ Low $1,000.00 · High $1,149.99 · 29 entries
 | 2026-11-18 | [$1,000.00](https://www.ebay.com/itm/800738984634) | direct |
 
 ##### Crucial CT64G56C46S5 — eBay (used)
-Low $799.99 · High $1,649.99 · 21 entries
+Low $799.99 · High $1,649.99 · 22 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,149.99](https://www.ebay.com/itm/227312572866) | direct |
 | 2026-12-15 | [$1,149.99](https://www.ebay.com/itm/227312572866) | direct |
 | 2026-12-14 | [$1,149.99](https://www.ebay.com/itm/227312572866) | direct |
 | 2026-12-13 | [$1,149.99](https://www.ebay.com/itm/227312572866) | direct |
@@ -206,10 +208,11 @@ Low $799.99 · High $1,649.99 · 21 entries
 | 2026-11-21 | [$1,099.99](https://www.ebay.com/itm/336908140792) | direct |
 
 ##### G.Skill F5-5600S4645A64GX1-RS — Amazon (third-party seller) (new)
-Low $1,999.99 · High $2,159.99 · 32 entries
+Low $1,999.99 · High $2,159.99 · 33 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,159.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
 | 2026-12-16 | [$2,159.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
 | 2026-12-15 | [$1,999.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
 | 2026-12-14 | [$1,999.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
@@ -239,22 +242,21 @@ Low $1,999.99 · High $2,159.99 · 32 entries
 | 2026-11-20 | [$1,999.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
 | 2026-11-19 | [$1,999.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
 | 2026-11-18 | [$1,999.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
-| 2026-11-17 | [$1,999.99](https://www.amazon.com/dp/B0G7RLK95V) | direct |
 
 </details>
 
 ### NVIDIA GPUs
 
-> **Cheapest new NVIDIA GPU on 2026-12-16:** RTX 3090 (24GB GDDR6X) at **$1,920.00** (Amazon) — [source](https://www.amazon.com/dp/B08HR6ZBYJ)
+> **Cheapest new NVIDIA GPU on 2026-12-17:** RTX 3090 (24GB GDDR6X) at **$1,915.00** (Amazon) — [source](https://www.amazon.com/dp/B08HR6ZBYJ)
 
 #### Cheapest by model
 
 | Model | Cheapest new | Cheapest used / refurbished |
 |---|---|---|
 | RTX 5090 | [$6,349.99](https://www.newegg.com/asus-rog-astral-rog-astral-rtx5090-p32g-edition20-geforce-rtx-5090-32gb-video-card-triple-fans/p/N82E16814126846?item=N82E16814126846) Newegg, 2026-11-22 | [$4,500.00](https://www.ebay.com/itm/960287895825) eBay, 2026-12-12 |
-| RTX 4090 | [$3,500.00](https://www.amazon.com/dp/B09YCLG5PB) 🔥 Amazon, 2026-12-16 | [$2,083.00](https://www.ebay.com/itm/800020842949) eBay, 2026-12-12 |
-| RTX 3090 Ti | [$2,060.00](https://www.amazon.com/dp/B09X4JVZB5) Amazon, 2026-12-16 | [$2,060.00](https://www.ebay.com/itm/116459159303) eBay, 2026-12-12 |
-| RTX 3090 | [$1,920.00](https://www.amazon.com/dp/B08HR6ZBYJ) Amazon, 2026-12-16 | [$1,600.00](https://www.ebay.com/itm/377725083983) eBay, 2026-12-12 |
+| RTX 4090 | [$3,500.00](https://www.amazon.com/dp/B09YCLG5PB) Amazon, 2026-12-17 | [$2,083.00](https://www.ebay.com/itm/800020842949) eBay, 2026-12-12 |
+| RTX 3090 Ti | [$2,060.00](https://www.amazon.com/dp/B09X4JVZB5) Amazon, 2026-12-17 | [$2,060.00](https://www.ebay.com/itm/116459159303) eBay, 2026-12-12 |
+| RTX 3090 | [$1,915.00](https://www.amazon.com/dp/B08HR6ZBYJ) Amazon, 2026-12-17 | [$1,600.00](https://www.ebay.com/itm/377725083983) eBay, 2026-12-12 |
 
 <sub>Uses the most recent logged price for each item, store and condition.</sub>
 
@@ -264,8 +266,8 @@ Low $1,999.99 · High $2,159.99 · 32 entries
 xychart-beta
     title "Most recent logged new price (USD)"
     x-axis ["RTX 5090", "RTX 4090", "RTX 3090 Ti", "RTX 3090"]
-    y-axis "USD" 1250 --> 7020
-    bar [6349.99, 3500.00, 2060.00, 1920.00]
+    y-axis "USD" 1240 --> 7020
+    bar [6349.99, 3500.00, 2060.00, 1915.00]
 ```
 
 <details>
@@ -276,9 +278,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RTX 5090 price per day (USD)"
-    x-axis ["11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 6060 --> 7640
-    line [7450.00, 6249.99, 6599.99, 6599.99, 6249.99, 6549.99, 6399.99, 6399.99, 6349.99, 6449.99, 6449.99, 6549.99, 6599.99, 6799.99, 6499.99, 6499.99, 6499.99, 6499.99, 6499.99, 6499.99, 7299.99, 6999.99, 6999.99, 6999.99, 6999.99, 6999.99, 6999.99, 7099.99, 7099.99, 7099.99, 7099.99, 7099.99, 7099.99]
+    line [7450.00, 6249.99, 6599.99, 6599.99, 6249.99, 6549.99, 6399.99, 6399.99, 6349.99, 6449.99, 6449.99, 6549.99, 6599.99, 6799.99, 6499.99, 6499.99, 6499.99, 6499.99, 6499.99, 6499.99, 7299.99, 6999.99, 6999.99, 6999.99, 6999.99, 6999.99, 6999.99, 7099.99, 7099.99, 7099.99, 7099.99, 7099.99, 7099.99, 6999.99]
 ```
 
 #### RTX 4090: cheapest new price over time
@@ -286,9 +288,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RTX 4090 price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 3200 --> 5800
-    line [5500.00, 5500.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 5300.00, 4449.00, 4449.00, 4449.00, 5469.00, 5469.00, 4600.00, 5469.00, 5459.00, 5459.00, 5459.00, 5424.00, 5200.00, 4449.00, 4890.00, 3600.00, 3600.00, 3600.00, 3500.00]
+    line [5500.00, 5500.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 4449.00, 5300.00, 4449.00, 4449.00, 4449.00, 5469.00, 5469.00, 4600.00, 5469.00, 5459.00, 5459.00, 5459.00, 5424.00, 5200.00, 4449.00, 4890.00, 3600.00, 3600.00, 3600.00, 3500.00, 3500.00]
 ```
 
 #### RTX 3090 Ti: cheapest new price over time
@@ -296,9 +298,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RTX 3090 Ti price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 1970 --> 2460
-    line [2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2400.00, 2200.00, 2160.00, 2155.00, 2200.00, 2200.00, 2400.00, 2400.00, 2300.00, 2400.00, 2400.00, 2400.00, 2033.00, 2033.00, 2033.00, 2060.00]
+    line [2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2150.00, 2400.00, 2200.00, 2160.00, 2155.00, 2200.00, 2200.00, 2400.00, 2400.00, 2300.00, 2400.00, 2400.00, 2400.00, 2033.00, 2033.00, 2033.00, 2060.00, 2060.00]
 ```
 
 #### RTX 3090: cheapest new price over time
@@ -306,9 +308,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RTX 3090 price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 1620 --> 2560
-    line [2450.00, 2450.00, 2300.00, 2300.00, 2225.00, 2300.00, 2225.00, 2225.00, 1950.00, 1729.00, 2200.00, 2200.00, 2150.00, 2150.00, 2280.00, 2250.00, 2150.00, 2150.00, 2230.00, 2230.00, 2130.00, 2130.00, 2230.00, 2200.00, 2100.00, 2100.00, 2100.00, 2080.00, 1920.00, 1920.00, 1920.00, 1920.00]
+    line [2450.00, 2450.00, 2300.00, 2300.00, 2225.00, 2300.00, 2225.00, 2225.00, 1950.00, 1729.00, 2200.00, 2200.00, 2150.00, 2150.00, 2280.00, 2250.00, 2150.00, 2150.00, 2230.00, 2230.00, 2130.00, 2130.00, 2230.00, 2200.00, 2100.00, 2100.00, 2100.00, 2080.00, 1920.00, 1920.00, 1920.00, 1920.00, 1915.00]
 ```
 
 </details>
@@ -319,7 +321,7 @@ xychart-beta
 |---|---|---|---|---|--:|--:|---|---|---|
 | RTX 5090 | RTX 5090 (Gigabyte Gaming OC) | 32GB GDDR7 | eBay | used | **$4,500.00** | — | 2026-12-12 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/960287895825) |
 | RTX 5090 | RTX 5090 (ASUS ROG White Astral) | 32GB GDDR7 | eBay | used | **$4,500.00** | — | 2026-12-14 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/880190129932) |
-| RTX 5090 | RTX 5090 (ASUS ROG Astral) | 32GB GDDR7 | eBay | used | **$4,799.00** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/820453904523) |
+| RTX 5090 | RTX 5090 (ASUS ROG Astral) | 32GB GDDR7 | eBay | used | **$4,799.00** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/820453904523) |
 | RTX 5090 | RTX 5090 (Gigabyte GAMING OC) | 32GB GDDR7 | eBay | used | **$5,749.00** | new | 2026-11-19 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/860153194427) |
 | RTX 5090 | RTX 5090 (ASUS ROG Astral OC) | 32GB GDDR7 | eBay | used | **$5,999.00** | new | 2026-11-15 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/880090793238) |
 | RTX 5090 | RTX 5090 (Gigabyte AORUS Master) | 32GB GDDR7 | eBay | used | **$5,999.00** | new | 2026-11-20 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/880045706132) |
@@ -329,28 +331,29 @@ xychart-beta
 | RTX 5090 | RTX 5090 (ASUS ProArt OC) | 32GB GDDR7 | Newegg | new | **$6,349.99** | new | 2026-11-22 | reported (videocardprices.com) | [link](https://www.newegg.com/asus-rog-astral-rog-astral-rtx5090-p32g-edition20-geforce-rtx-5090-32gb-video-card-triple-fans/p/N82E16814126846?item=N82E16814126846) |
 | RTX 5090 | RTX 5090 (ASUS ROG Astral OC) | 32GB GDDR7 | Newegg | new | **$6,449.99** | 🔺 $50.00 | 2026-11-23 | reported (videocardprices.com) | [link](https://www.newegg.com/asus-rog-astral-rog-astral-rtx5090-o32g-gaming-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814126751?item=N82E16814126751) |
 | RTX 5090 | RTX 5090 (GIGABYTE AORUS) | 32GB GDDR7 | Newegg | new | **$6,799.99** | 🔺 $250.00 | 2026-11-27 | reported (videocardprices.com) | [link](https://www.newegg.com/gigabyte-gv-n5090aorusm-ice-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932765?item=N82E16814932765) |
+| RTX 5090 | RTX 5090 (GIGABYTE Gaming) | 32GB GDDR7 | Newegg | new | **$6,999.99** | 🔻 $100.00 | 2026-12-17 | reported (videocardprices.com) | [link](https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761?item=N82E16814932761) |
 | RTX 5090 | RTX 5090 (MSI Gaming) | 32GB GDDR7 | Newegg | new | **$6,999.99** | new | 2026-12-05 | reported (videocardprices.com) | [link](https://www.newegg.com/msi-rtx-5090-32g-gaming-trio-oc-geforce-rtx-5090-32gb-graphics-card/p/N82E16814137919?item=N82E16814137919) |
 | RTX 5090 | RTX 5090 (MSI Ventus) | 32GB GDDR7 | Newegg | new | **$6,999.99** | — | 2026-12-10 | reported (videocardprices.com) | [link](https://www.newegg.com/msi-rtx-5090-32g-ventus-3x-oc-geforce-rtx-5090-32gb-graphics-card/p/N82E16814137920?item=N82E16814137920) |
-| RTX 5090 | RTX 5090 (GIGABYTE Gaming) | 32GB GDDR7 | Newegg | new | **$7,099.99** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761?item=N82E16814932761) |
 | RTX 5090 | RTX 5090 (ASUS TUF Gaming OC) | 32GB GDDR7 | Amazon | new | **$7,275.00** | — | 2026-12-02 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DS2X13PH) |
 | RTX 5090 | RTX 5090 (ASUS ROG Astral BTF OC) | 32GB GDDR7 | Amazon | new | **$7,299.99** | — | 2026-12-08 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0FJVQYGQW) |
-| RTX 5090 | RTX 5090 (ASUS ROG Astral OC) | 32GB GDDR7 | Amazon | new | **$7,485.00** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DS2WQZ2M) |
+| RTX 5090 | RTX 5090 (ASUS ROG Astral OC) | 32GB GDDR7 | Amazon | new | **$7,485.00** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DS2WQZ2M) |
 | RTX 4090 | RTX 4090 | 24GB GDDR6X | eBay | used | **$2,083.00** | 🔺 $783.00 | 2026-12-12 | reported (gpudeals.net) | [link](https://www.ebay.com/itm/800020842949) |
-| RTX 4090 | RTX 4090 | 24GB GDDR6X | Amazon | new | **$3,500.00 🔥** | 🔻 $100.00 | 2026-12-16 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B09YCLG5PB) |
-| RTX 3090 Ti | RTX 3090 Ti | 24GB GDDR6X | Amazon | new | **$2,060.00** | 🔺 $27.00 | 2026-12-16 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B09X4JVZB5) |
+| RTX 4090 | RTX 4090 | 24GB GDDR6X | Amazon | new | **$3,500.00** | — | 2026-12-17 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B09YCLG5PB) |
+| RTX 3090 Ti | RTX 3090 Ti | 24GB GDDR6X | Amazon | new | **$2,060.00** | — | 2026-12-17 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B09X4JVZB5) |
 | RTX 3090 Ti | RTX 3090 Ti | 24GB GDDR6X | eBay | used | **$2,060.00** | 🔺 $10.00 | 2026-12-12 | reported (gpudeals.net) | [link](https://www.ebay.com/itm/116459159303) |
 | RTX 3090 | RTX 3090 | 24GB GDDR6X | eBay | used | **$1,600.00** | 🔻 $99.00 | 2026-12-12 | reported (gpudeals.net) | [link](https://www.ebay.com/itm/377725083983) |
 | RTX 3090 | RTX 3090 (NVIDIA Founders Edition) | 24GB GDDR6X | Amazon (third-party seller) | used | **$1,799.22** | new | 2026-11-14 | reported (camelcamelcamel) | [link](https://camelcamelcamel.com/product/B08HR6ZBYJ) |
-| RTX 3090 | RTX 3090 | 24GB GDDR6X | Amazon | new | **$1,920.00** | — | 2026-12-16 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B08HR6ZBYJ) |
+| RTX 3090 | RTX 3090 | 24GB GDDR6X | Amazon | new | **$1,915.00** | 🔻 $5.00 | 2026-12-17 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B08HR6ZBYJ) |
 
 <details>
 <summary><b>NVIDIA GPUs: price history</b></summary>
 
 ##### RTX 3090 — Amazon (new)
-Low $1,729.00 · High $2,450.00 · 32 entries
+Low $1,729.00 · High $2,450.00 · 33 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,915.00](https://www.amazon.com/dp/B08HR6ZBYJ) | reported (gpudeals.net) |
 | 2026-12-16 | [$1,920.00](https://www.amazon.com/dp/B08HR6ZBYJ) | reported (gpudeals.net) |
 | 2026-12-15 | [$1,920.00](https://www.amazon.com/dp/B08HR6ZBYJ) | reported (gpudeals.net) |
 | 2026-12-14 | [$1,920.00](https://www.amazon.com/dp/B08HR6ZBYJ) | reported (gpudeals.net) |
@@ -380,7 +383,6 @@ Low $1,729.00 · High $2,450.00 · 32 entries
 | 2026-11-20 | [$2,300.00](https://www.amazon.com/dp/B09GWB753L) | reported (gpudeals.net) |
 | 2026-11-19 | [$2,225.00](https://www.amazon.com/dp/B09GWB753L) | reported (gpudeals.net) |
 | 2026-11-18 | [$2,300.00](https://www.amazon.com/dp/B09GWB753L) | reported (gpudeals.net) |
-| 2026-11-17 | [$2,300.00](https://www.amazon.com/dp/B09GWB753L) | reported (gpudeals.net) |
 
 ##### RTX 3090 — eBay (used)
 Low $1,284.00 · High $1,748.00 · 28 entries
@@ -424,10 +426,11 @@ Low $1,799.22 · High $1,799.22 · 1 entry
 | 2026-11-14 | [$1,799.22](https://camelcamelcamel.com/product/B08HR6ZBYJ) | reported (camelcamelcamel) |
 
 ##### RTX 3090 Ti — Amazon (new)
-Low $2,033.00 · High $2,400.00 · 32 entries
+Low $2,033.00 · High $2,400.00 · 33 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,060.00](https://www.amazon.com/dp/B09X4JVZB5) | reported (gpudeals.net) |
 | 2026-12-16 | [$2,060.00](https://www.amazon.com/dp/B09X4JVZB5) | reported (gpudeals.net) |
 | 2026-12-15 | [$2,033.00](https://www.amazon.com/dp/B09XJCNYT8) | reported (gpudeals.net) |
 | 2026-12-14 | [$2,033.00](https://www.amazon.com/dp/B09XJCNYT8) | reported (gpudeals.net) |
@@ -457,7 +460,6 @@ Low $2,033.00 · High $2,400.00 · 32 entries
 | 2026-11-20 | [$2,150.00](https://www.amazon.com/dp/B0BKH8HDWK) | reported (gpudeals.net) |
 | 2026-11-19 | [$2,150.00](https://www.amazon.com/dp/B0BKH8HDWK) | reported (gpudeals.net) |
 | 2026-11-18 | [$2,150.00](https://www.amazon.com/dp/B0BKH8HDWK) | reported (gpudeals.net) |
-| 2026-11-17 | [$2,150.00](https://www.amazon.com/dp/B0BKH8HDWK) | reported (gpudeals.net) |
 
 ##### RTX 3090 Ti — eBay (used)
 Low $1,800.00 · High $2,080.00 · 28 entries
@@ -494,10 +496,11 @@ Low $1,800.00 · High $2,080.00 · 28 entries
 | 2026-11-15 | [$1,895.00](https://www.ebay.com/itm/366810925420) | reported (gpudeals.net) |
 
 ##### RTX 4090 — Amazon (new)
-Low $3,500.00 · High $5,500.00 · 32 entries
+Low $3,500.00 · High $5,500.00 · 33 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,500.00](https://www.amazon.com/dp/B09YCLG5PB) | reported (gpudeals.net) |
 | 2026-12-16 | [$3,500.00](https://www.amazon.com/dp/B09YCLG5PB) | reported (gpudeals.net) |
 | 2026-12-15 | [$3,600.00](https://www.amazon.com/dp/B09YCLG5PB) | reported (gpudeals.net) |
 | 2026-12-14 | [$3,600.00](https://www.amazon.com/dp/B09YCLG5PB) | reported (gpudeals.net) |
@@ -527,7 +530,6 @@ Low $3,500.00 · High $5,500.00 · 32 entries
 | 2026-11-20 | [$4,449.00](https://www.amazon.com/dp/B0CPB3P36K) | reported (gpudeals.net) |
 | 2026-11-19 | [$4,449.00](https://www.amazon.com/dp/B0CPB3P36K) | reported (gpudeals.net) |
 | 2026-11-18 | [$4,449.00](https://www.amazon.com/dp/B0CPB3P36K) | reported (gpudeals.net) |
-| 2026-11-17 | [$4,449.00](https://www.amazon.com/dp/B0CPB3P36K) | reported (gpudeals.net) |
 
 ##### RTX 4090 — eBay (used)
 Low $1,300.00 · High $2,083.00 · 28 entries
@@ -590,10 +592,11 @@ Low $7,199.00 · High $7,299.99 · 6 entries
 | 2026-12-03 | [$7,199.00](https://www.amazon.com/dp/B0FJVQYGQW) | reported (videocardprices.com) |
 
 ##### RTX 5090 (ASUS ROG Astral OC) — Amazon (new)
-Low $7,195.00 · High $7,485.00 · 8 entries
+Low $7,195.00 · High $7,485.00 · 9 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$7,485.00](https://www.amazon.com/dp/B0DS2WQZ2M) | reported (videocardprices.com) |
 | 2026-12-16 | [$7,485.00](https://www.amazon.com/dp/B0DS2WQZ2M) | reported (videocardprices.com) |
 | 2026-12-15 | [$7,485.00](https://www.amazon.com/dp/B0DS2WQZ2M) | reported (videocardprices.com) |
 | 2026-12-14 | [$7,485.00](https://www.amazon.com/dp/B0DS2WQZ2M) | reported (videocardprices.com) |
@@ -622,10 +625,11 @@ Low $5,999.00 · High $5,999.00 · 1 entry
 | 2026-11-15 | [$5,999.00](https://www.ebay.com/itm/880090793238) | reported (videocardprices.com) |
 
 ##### RTX 5090 (ASUS ROG Astral) — eBay (used)
-Low $4,799.00 · High $4,990.00 · 3 entries
+Low $4,799.00 · High $4,990.00 · 4 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,799.00](https://www.ebay.com/itm/820453904523) | reported (videocardprices.com) |
 | 2026-12-16 | [$4,799.00](https://www.ebay.com/itm/820453904523) | reported (videocardprices.com) |
 | 2026-12-15 | [$4,799.00](https://www.ebay.com/itm/820453904523) | reported (videocardprices.com) |
 | 2026-12-10 | [$4,990.00](https://www.ebay.com/itm/307324858633) | reported (videocardprices.com) |
@@ -675,10 +679,11 @@ Low $6,549.99 · High $6,799.99 · 4 entries
 | 2026-11-16 | [$6,599.99](https://www.newegg.com/gigabyte-gv-n5090aorusx-w-32gd-geforce-rtx-5090-32gb-graphics-card/p/N82E16814932763?item=N82E16814932763) | reported (videocardprices.com) |
 
 ##### RTX 5090 (GIGABYTE Gaming) — Newegg (new)
-Low $6,449.99 · High $7,099.99 · 15 entries
+Low $6,449.99 · High $7,099.99 · 16 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$6,999.99](https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761?item=N82E16814932761) | reported (videocardprices.com) |
 | 2026-12-16 | [$7,099.99](https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761?item=N82E16814932761) | reported (videocardprices.com) |
 | 2026-12-15 | [$7,099.99](https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761?item=N82E16814932761) | reported (videocardprices.com) |
 | 2026-12-14 | [$7,099.99](https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761?item=N82E16814932761) | reported (videocardprices.com) |
@@ -772,7 +777,7 @@ Low $6,000.00 · High $6,000.00 · 17 entries
 
 ### AMD GPUs
 
-> **Cheapest new AMD GPU on 2026-12-16:** RX 9070 (GIGABYTE Gaming) (16GB GDDR6) at **$879.99** (Newegg) — [source](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752)
+> **Cheapest new AMD GPU on 2026-12-17:** RX 9070 (GIGABYTE Gaming) (16GB GDDR6) at **$879.99** (Newegg) — [source](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752)
 
 #### Cheapest by model
 
@@ -780,8 +785,8 @@ Low $6,000.00 · High $6,000.00 · 17 entries
 |---|---|---|
 | RX 9070 XT | [$979.99](https://www.newegg.com/asrock-challenger-rx9070xt-cl-16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814930145?item=N82E16814930145) Newegg, 2026-11-29 | [$820.00](https://www.ebay.com/itm/840143580053) eBay, 2026-11-20 |
 | RX 9070 | [$749.99](https://www.newegg.com/asrock-challenger-rx9070-cl-16g-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814930138?item=N82E16814930138) Newegg, 2026-11-25 | [$750.00](https://www.ebay.com/itm/407407912661) eBay, 2026-12-04 |
-| RX 7900 XTX | [$1,989.00](https://www.amazon.com/dp/B0BSN878GR) Amazon, 2026-12-16 | [$950.00](https://www.ebay.com/itm/800926620046) eBay, 2026-11-19 |
-| RX 7900 XT | [$900.00](https://www.amazon.com/dp/B0BMNGT8XM) Amazon, 2026-12-16 | [$940.00](https://www.ebay.com/itm/237242954939) eBay, 2026-12-12 |
+| RX 7900 XTX | [$1,989.00](https://www.amazon.com/dp/B0BSN878GR) Amazon, 2026-12-17 | [$950.00](https://www.ebay.com/itm/800926620046) eBay, 2026-11-19 |
+| RX 7900 XT | [$900.00](https://www.amazon.com/dp/B0BMNGT8XM) Amazon, 2026-12-17 | [$940.00](https://www.ebay.com/itm/237242954939) eBay, 2026-12-12 |
 
 <sub>Uses the most recent logged price for each item, store and condition.</sub>
 
@@ -803,9 +808,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RX 9070 XT price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 930 --> 1060
-    line [949.99, 949.99, 999.99, 999.99, 999.99, 979.99, 979.99, 979.99, 979.99, 979.99, 979.99, 999.99, 979.99, 979.99, 979.99, 999.99, 999.99, 999.99, 1019.99, 1034.99, 1034.99, 1034.99, 1045.00, 1031.88, 1034.99, 1032.30, 1034.99, 1034.99, 1034.99, 1034.99, 1034.99, 1034.99]
+    line [949.99, 949.99, 999.99, 999.99, 999.99, 979.99, 979.99, 979.99, 979.99, 979.99, 979.99, 999.99, 979.99, 979.99, 979.99, 999.99, 999.99, 999.99, 1019.99, 1034.99, 1034.99, 1034.99, 1045.00, 1031.88, 1034.99, 1032.30, 1034.99, 1034.99, 1034.99, 1034.99, 1034.99, 1034.99, 1034.99]
 ```
 
 #### RX 9070: cheapest new price over time
@@ -813,9 +818,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RX 9070 price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 720 --> 980
-    line [879.99, 879.99, 879.99, 879.99, 879.99, 879.99, 879.99, 879.99, 859.99, 859.99, 749.99, 859.99, 899.99, 899.99, 899.99, 899.99, 899.99, 899.99, 899.99, 899.99, 949.90, 949.90, 949.90, 949.90, 949.90, 949.90, 879.99, 879.99, 879.99, 879.99, 879.99, 879.99]
+    line [879.99, 879.99, 879.99, 879.99, 879.99, 879.99, 879.99, 879.99, 859.99, 859.99, 749.99, 859.99, 899.99, 899.99, 899.99, 899.99, 899.99, 899.99, 899.99, 899.99, 949.90, 949.90, 949.90, 949.90, 949.90, 949.90, 879.99, 879.99, 879.99, 879.99, 879.99, 879.99, 879.99]
 ```
 
 #### RX 7900 XTX: cheapest new price over time
@@ -823,9 +828,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RX 7900 XTX price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 910 --> 2520
-    line [1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 2330.00, 2275.00, 2275.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2245.00, 2245.00, 2245.00, 2245.00, 1989.00, 1989.00, 1989.00]
+    line [1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 1099.99, 2330.00, 2275.00, 2275.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2249.00, 2245.00, 2245.00, 2245.00, 2245.00, 1989.00, 1989.00, 1989.00, 1989.00]
 ```
 
 #### RX 7900 XT: cheapest new price over time
@@ -833,9 +838,9 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Lowest new RX 7900 XT price per day (USD)"
-    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 890 --> 980
-    line [946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 900.00, 900.00, 900.00, 900.00]
+    line [946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 946.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 966.00, 900.00, 900.00, 900.00, 900.00, 900.00]
 ```
 
 </details>
@@ -849,7 +854,7 @@ xychart-beta
 | RX 9070 XT | RX 9070 XT (ASRock Challenger) | 16GB GDDR6 | eBay | used | **$850.00 🔥** | 🔻 $49.99 | 2026-12-15 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/227661635891) |
 | RX 9070 XT | RX 9070 XT (GIGABYTE Gaming OC Windforce) | 16GB GDDR6 | eBay | used | **$880.00** | new | 2026-11-22 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/206717711694) |
 | RX 9070 XT | RX 9070 XT (PowerColor OC) | 16GB GDDR6 | eBay | used | **$899.00** | new | 2026-11-15 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/168853292500) |
-| RX 9070 XT | RX 9070 XT (GIGABYTE Gaming OC) | 16GB GDDR6 | eBay | used | **$899.99** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/168927347602) |
+| RX 9070 XT | RX 9070 XT (GIGABYTE Gaming OC) | 16GB GDDR6 | eBay | used | **$899.99** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/168927347602) |
 | RX 9070 XT | RX 9070 XT (PowerColor Reaper) | 16GB GDDR6 | eBay | used | **$900.00** | new | 2026-11-29 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/920190722023) |
 | RX 9070 XT | RX 9070 XT (XFX Quicksilver Triple Fan) | 16GB GDDR6 | eBay | used | **$900.00** | — | 2026-12-13 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/377717947034) |
 | RX 9070 XT | RX 9070 XT (ASRock Steel Legend) | 16GB GDDR6 | eBay | used | **$920.00** | new | 2026-12-09 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/880182403597) |
@@ -862,22 +867,24 @@ xychart-beta
 | RX 9070 XT | RX 9070 XT (XFX Mercury OC Gaming) | 16GB GDDR6 | Newegg | new | **$979.99** | new | 2026-11-22 | reported (videocardprices.com) | [link](https://www.newegg.com/xfx-mercury-rx-97trgbbba-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814150923?item=N82E16814150923) |
 | RX 9070 XT | RX 9070 XT (ASRock Steel Legend) | 16GB GDDR6 | Newegg | new | **$999.99** | — | 2026-12-02 | reported (videocardprices.com) | [link](https://www.newegg.com/asrock-steel-legend-rx9070xt-sl-16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814930136?item=N82E16814930136) |
 | RX 9070 XT | RX 9070 XT (ASUS PRIME) | 16GB GDDR6 | eBay | used | **$999.99** | — | 2026-12-06 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/960163691561) |
-| RX 9070 XT | RX 9070 XT (GIGABYTE Gaming OC) | 16GB GDDR6 | Amazon | new | **$1,034.99** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DS2QG2KW) |
+| RX 9070 XT | RX 9070 XT (GIGABYTE Gaming OC) | 16GB GDDR6 | Amazon | new | **$1,034.99** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DS2QG2KW) |
 | RX 9070 XT | RX 9070 XT (GIGABYTE Gaming) | 16GB GDDR6 | Newegg | new | **$1,034.99** | — | 2026-12-11 | reported (videocardprices.com) | [link](https://www.newegg.com/gigabyte-gv-r9070xtgaming-oc-16gd-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814932751?item=N82E16814932751) |
-| RX 9070 XT | RX 9070 XT (ASUS PRIME) | 16GB GDDR6 | Newegg | new | **$1,045.00** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?item=N82E16814126746) |
+| RX 9070 XT | RX 9070 XT (ASUS PRIME) | 16GB GDDR6 | Newegg | new | **$1,045.00** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?item=N82E16814126746) |
 | RX 9070 XT | RX 9070 XT (XFX Swift Triple Fan Gaming) | 16GB GDDR6 | Amazon | new | **$1,059.99** | — | 2026-12-07 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DXLG4FJ3) |
 | RX 9070 | RX 9070 (ASRock Challenger) | 16GB GDDR6 | Newegg | new | **$749.99** | new | 2026-11-25 | reported (videocardprices.com) | [link](https://www.newegg.com/asrock-challenger-rx9070-cl-16g-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814930138?item=N82E16814930138) |
 | RX 9070 | RX 9070 (Gigabyte Gaming OC) | 16GB GDDR6 | eBay | used | **$750.00** | new | 2026-12-04 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/407407912661) |
 | RX 9070 | RX 9070 (AsRock Challenger) | 16GB GDDR6 | eBay | used | **$819.99** | 🔺 $19.99 | 2026-12-11 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/407419993611) |
 | RX 9070 | RX 9070 (ASRock Challenger) | 16GB GDDR6 | eBay | used | **$825.00 🔥** | 🔻 $25.00 | 2026-12-13 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/407428099752) |
 | RX 9070 | RX 9070 (ASRock Steel Legend) | 16GB GDDR6 | eBay | used | **$848.99** | new | 2026-11-15 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/327453479284) |
+| RX 9070 | RX 9070 (ASUS TUF Gaming) | 16GB GDDR6 | eBay | used | **$849.99** | new | 2026-12-17 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/257899737398) |
 | RX 9070 | RX 9070 (Hellhound) | 16GB GDDR6 | eBay | used | **$850.00** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/960270490045) |
-| RX 9070 | RX 9070 (GIGABYTE Gaming) | 16GB GDDR6 | Newegg | new | **$879.99** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752) |
+| RX 9070 | RX 9070 (GIGABYTE Gaming) | 16GB GDDR6 | Newegg | new | **$879.99** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752) |
 | RX 9070 | RX 9070 (XFX Swift OC Triple Fan) | 16GB GDDR6 | Amazon | new | **$899.99** | — | 2026-12-03 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0F1GFKD47) |
-| RX 9070 | RX 9070 (ASRock Challenger OC) | 16GB GDDR6 | Amazon | new | **$949.90** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DTTKCTRD) |
+| RX 9070 | RX 9070 (ASRock Challenger OC) | 16GB GDDR6 | Amazon | new | **$949.90** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0DTTKCTRD) |
 | RX 9070 | RX 9070 (ASUS PRIME) | 16GB GDDR6 | Newegg | new | **$1,019.99** | — | 2026-12-10 | reported (videocardprices.com) | [link](https://www.newegg.com/asus-prime-rx9070-o16g-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814126748?item=N82E16814126748) |
 | RX 7900 XTX | RX 7900 XTX (XFX Speedster MERC310 HDMI DP) | 24GB GDDR6 | eBay | used | **$950.00** | new | 2026-11-19 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/800926620046) |
 | RX 7900 XTX | RX 7900 XTX (GIGABYTE AORUS ELITE) | 24GB GDDR6 | eBay | used | **$1,100.00** | new | 2026-12-16 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/801042247226) |
+| RX 7900 XTX | RX 7900 XTX (ASRock Taichi RGB) | 24GB GDDR6 | eBay | used | **$1,100.00** | new | 2026-12-17 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/336944017155) |
 | RX 7900 XTX | RX 7900 XTX (Gigabyte Gaming OC) | 24GB GDDR6 | eBay | used | **$1,140.00** | new | 2026-11-27 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/287759454827) |
 | RX 7900 XTX | RX 7900 XTX (GIGABYTE) | 24GB GDDR6 | eBay | used | **$1,199.00** | new | 2026-12-15 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/287797503296) |
 | RX 7900 XTX | RX 7900 XTX (ASROCK WHITE DESKTOP) | 24GB GDDR6 | eBay | used | **$1,199.99** | new | 2026-11-28 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/168881347048) |
@@ -892,19 +899,20 @@ xychart-beta
 | RX 7900 XTX | RX 7900 XTX (Sapphire Gaming) | 24GB GDDR6 | eBay | used | **$1,299.97** | new | 2026-11-29 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/117538931841) |
 | RX 7900 XTX | RX 7900 XTX (XFX Speedster MERC310 Black Gaming) | 24GB GDDR6 | eBay | used | **$1,299.99** | new | 2026-12-10 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/126730355517) |
 | RX 7900 XTX | RX 7900 XTX (PowerColor Hellhound OC) | 24GB GDDR6 | eBay | used | **$1,300.00** | — | 2026-12-08 | reported (videocardprices.com) | [link](https://www.ebay.com/itm/920215380696) |
-| RX 7900 XTX | RX 7900 XTX (MSI Gaming Trio Classic) | 24GB GDDR6 | Amazon | new | **$1,989.00** | — | 2026-12-16 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0BSN878GR) |
+| RX 7900 XTX | RX 7900 XTX (MSI Gaming Trio Classic) | 24GB GDDR6 | Amazon | new | **$1,989.00** | — | 2026-12-17 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0BSN878GR) |
 | RX 7900 XTX | RX 7900 XTX (ASRock Phantom Gaming OC) | 24GB GDDR6 | Amazon | new | **$2,245.00** | — | 2026-12-13 | reported (videocardprices.com) | [link](https://www.amazon.com/dp/B0F6YRGX5Z) |
-| RX 7900 XT | RX 7900 XT | 20GB GDDR6 | Amazon | new | **$900.00** | — | 2026-12-16 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B0BMNGT8XM) |
+| RX 7900 XT | RX 7900 XT | 20GB GDDR6 | Amazon | new | **$900.00** | — | 2026-12-17 | reported (gpudeals.net) | [link](https://www.amazon.com/dp/B0BMNGT8XM) |
 | RX 7900 XT | RX 7900 XT | 20GB GDDR6 | eBay | used | **$940.00** | 🔻 $28.00 | 2026-12-12 | reported (gpudeals.net) | [link](https://www.ebay.com/itm/237242954939) |
 
 <details>
 <summary><b>AMD GPUs: price history</b></summary>
 
 ##### RX 7900 XT — Amazon (new)
-Low $900.00 · High $966.00 · 32 entries
+Low $900.00 · High $966.00 · 33 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$900.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
 | 2026-12-16 | [$900.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
 | 2026-12-15 | [$900.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
 | 2026-12-14 | [$900.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
@@ -934,7 +942,6 @@ Low $900.00 · High $966.00 · 32 entries
 | 2026-11-20 | [$946.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
 | 2026-11-19 | [$946.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
 | 2026-11-18 | [$946.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
-| 2026-11-17 | [$946.00](https://www.amazon.com/dp/B0BMNGT8XM) | reported (gpudeals.net) |
 
 ##### RX 7900 XT — eBay (used)
 Low $850.00 · High $986.00 · 28 entries
@@ -1021,6 +1028,13 @@ Low $1,199.99 · High $1,199.99 · 3 entries
 | 2026-12-01 | [$1,199.99](https://www.ebay.com/itm/206734074515) | reported (videocardprices.com) |
 | 2026-11-30 | [$1,199.99](https://www.ebay.com/itm/206734074515) | reported (videocardprices.com) |
 
+##### RX 7900 XTX (ASRock Taichi RGB) — eBay (used)
+Low $1,100.00 · High $1,100.00 · 1 entry
+
+| Date | Price | Basis |
+|---|--:|---|
+| 2026-12-17 | [$1,100.00](https://www.ebay.com/itm/336944017155) | reported (videocardprices.com) |
+
 ##### RX 7900 XTX (ASRock Taichi White OC) — eBay (used)
 Low $1,299.00 · High $1,299.00 · 1 entry
 
@@ -1050,10 +1064,11 @@ Low $1,140.00 · High $1,140.00 · 1 entry
 | 2026-11-27 | [$1,140.00](https://www.ebay.com/itm/287759454827) | reported (videocardprices.com) |
 
 ##### RX 7900 XTX (MSI Gaming Trio Classic) — Amazon (new)
-Low $1,989.00 · High $1,989.00 · 3 entries
+Low $1,989.00 · High $1,989.00 · 4 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,989.00](https://www.amazon.com/dp/B0BSN878GR) | reported (videocardprices.com) |
 | 2026-12-16 | [$1,989.00](https://www.amazon.com/dp/B0BSN878GR) | reported (videocardprices.com) |
 | 2026-12-15 | [$1,989.00](https://www.amazon.com/dp/B0BSN878GR) | reported (videocardprices.com) |
 | 2026-12-14 | [$1,989.00](https://www.amazon.com/dp/B0BSN878GR) | reported (videocardprices.com) |
@@ -1135,10 +1150,11 @@ Low $950.00 · High $950.00 · 1 entry
 | 2026-11-19 | [$950.00](https://www.ebay.com/itm/800926620046) | reported (videocardprices.com) |
 
 ##### RX 9070 (ASRock Challenger OC) — Amazon (new)
-Low $949.90 · High $949.90 · 13 entries
+Low $949.90 · High $949.90 · 14 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$949.90](https://www.amazon.com/dp/B0DTTKCTRD) | reported (videocardprices.com) |
 | 2026-12-16 | [$949.90](https://www.amazon.com/dp/B0DTTKCTRD) | reported (videocardprices.com) |
 | 2026-12-15 | [$949.90](https://www.amazon.com/dp/B0DTTKCTRD) | reported (videocardprices.com) |
 | 2026-12-14 | [$949.90](https://www.amazon.com/dp/B0DTTKCTRD) | reported (videocardprices.com) |
@@ -1192,6 +1208,13 @@ Low $1,019.99 · High $1,019.99 · 2 entries
 | 2026-12-10 | [$1,019.99](https://www.newegg.com/asus-prime-rx9070-o16g-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814126748?item=N82E16814126748) | reported (videocardprices.com) |
 | 2026-12-09 | [$1,019.99](https://www.newegg.com/asus-prime-rx9070-o16g-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814126748?item=N82E16814126748) | reported (videocardprices.com) |
 
+##### RX 9070 (ASUS TUF Gaming) — eBay (used)
+Low $849.99 · High $849.99 · 1 entry
+
+| Date | Price | Basis |
+|---|--:|---|
+| 2026-12-17 | [$849.99](https://www.ebay.com/itm/257899737398) | reported (videocardprices.com) |
+
 ##### RX 9070 (AsRock Challenger) — eBay (used)
 Low $800.00 · High $830.00 · 8 entries
 
@@ -1207,10 +1230,11 @@ Low $800.00 · High $830.00 · 8 entries
 | 2026-11-16 | [$830.00](https://www.ebay.com/itm/267843983228) | reported (videocardprices.com) |
 
 ##### RX 9070 (GIGABYTE Gaming) — Newegg (new)
-Low $879.99 · High $934.99 · 18 entries
+Low $879.99 · High $934.99 · 19 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$879.99](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752) | reported (videocardprices.com) |
 | 2026-12-16 | [$879.99](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752) | reported (videocardprices.com) |
 | 2026-12-15 | [$879.99](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752) | reported (videocardprices.com) |
 | 2026-12-14 | [$879.99](https://www.newegg.com/gigabyte-gv-r9070gaming-oc-16gd-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814932752?item=N82E16814932752) | reported (videocardprices.com) |
@@ -1334,10 +1358,11 @@ Low $920.00 · High $920.00 · 1 entry
 | 2026-12-09 | [$920.00](https://www.ebay.com/itm/880182403597) | reported (videocardprices.com) |
 
 ##### RX 9070 XT (ASUS PRIME) — Newegg (new)
-Low $1,045.00 · High $1,045.00 · 9 entries
+Low $1,045.00 · High $1,045.00 · 10 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,045.00](https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?item=N82E16814126746) | reported (videocardprices.com) |
 | 2026-12-16 | [$1,045.00](https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?item=N82E16814126746) | reported (videocardprices.com) |
 | 2026-12-15 | [$1,045.00](https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?item=N82E16814126746) | reported (videocardprices.com) |
 | 2026-12-14 | [$1,045.00](https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?item=N82E16814126746) | reported (videocardprices.com) |
@@ -1382,10 +1407,11 @@ Low $880.00 · High $880.00 · 1 entry
 | 2026-11-22 | [$880.00](https://www.ebay.com/itm/206717711694) | reported (videocardprices.com) |
 
 ##### RX 9070 XT (GIGABYTE Gaming OC) — Amazon (new)
-Low $1,025.99 · High $1,034.99 · 27 entries
+Low $1,025.99 · High $1,034.99 · 28 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,034.99](https://www.amazon.com/dp/B0DS2QG2KW) | reported (videocardprices.com) |
 | 2026-12-16 | [$1,034.99](https://www.amazon.com/dp/B0DS2QG2KW) | reported (videocardprices.com) |
 | 2026-12-15 | [$1,034.99](https://www.amazon.com/dp/B0DS2QG2KW) | reported (videocardprices.com) |
 | 2026-12-14 | [$1,034.99](https://www.amazon.com/dp/B0DS2QG2KW) | reported (videocardprices.com) |
@@ -1415,10 +1441,11 @@ Low $1,025.99 · High $1,034.99 · 27 entries
 | 2026-11-15 | [$1,034.99](https://videocardprices.com/card/amd-rx-9070-xt/) | reported (videocardprices.com) |
 
 ##### RX 9070 XT (GIGABYTE Gaming OC) — eBay (used)
-Low $899.99 · High $925.00 · 4 entries
+Low $899.99 · High $925.00 · 5 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$899.99](https://www.ebay.com/itm/168927347602) | reported (videocardprices.com) |
 | 2026-12-16 | [$899.99](https://www.ebay.com/itm/168927347602) | reported (videocardprices.com) |
 | 2026-11-28 | [$899.99](https://www.ebay.com/itm/168872385219) | reported (videocardprices.com) |
 | 2026-11-27 | [$899.99](https://www.ebay.com/itm/168872385219) | reported (videocardprices.com) |
@@ -1510,7 +1537,7 @@ Low $820.00 · High $820.00 · 1 entry
 
 ### eGPUs
 
-> No new eGPU price was found on 2026-12-16.
+> No new eGPU price was found on 2026-12-17.
 
 #### Cheapest new eGPU price over time
 
@@ -1598,16 +1625,16 @@ Low $599.99 · High $599.99 · 3 entries
 
 ### MacBooks
 
-> **Cheapest new high-memory MacBook on 2026-12-16:** MacBook Pro 14 M5 Pro 48GB (48GB RAM, 1TB SSD, 15C CPU/16C GPU) at **$3,249.00** (Amazon (third-party seller)) — [source](https://www.amazon.com/dp/B0H46QQ5KM)
+> **Cheapest new high-memory MacBook on 2026-12-17:** MacBook Pro 14 M5 Pro 48GB (48GB RAM, 1TB SSD, 15C CPU/16C GPU) at **$3,099.00** (Amazon (third-party seller)) — [source](https://www.amazon.com/dp/B0GVKXD6F8)
 
 #### Cheapest new high-memory MacBook price over time
 
 ```mermaid
 xychart-beta
     title "Lowest new high-memory MacBook price per day (USD)"
-    x-axis ["11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "USD" 3030 --> 3340
-    line [3239.09, 3239.10, 3299.74, 3299.74, 3089.95, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3072.00, 3072.00, 3072.00, 3072.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00]
+    line [3239.09, 3239.10, 3299.74, 3299.74, 3089.95, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3299.74, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3072.00, 3072.00, 3072.00, 3072.00, 3249.00, 3249.00, 3249.00, 3249.00, 3249.00, 3099.00]
 ```
 
 #### Latest price by item (new, cheapest store)
@@ -1615,90 +1642,90 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "Most recent logged price (USD)"
-    x-axis ["MacBook Pro 16 M4 Max 48GB", "MacBook Pro 14 M5 Pro 48GB", "MacBook Pro 14 M2 Max 96GB", "MacBook Pro 14 M2 Max 64GB", "MacBook Pro 16 M5 Pro 48GB", "MacBook Pro 14 M5 Pro 64GB", "MacBook Pro 14 M3 Max 64GB", "MacBook Pro 16 M5 Pro 64GB", "MacBook Pro 16 M5 Max 48GB", "MacBook Pro 14 M4 Max 64GB", "MacBook Pro 16 M5 Max 64GB", "MacBook Pro 14 M5 Max 64GB", "MacBook Pro 14 M5 Max 128GB", "MacBook Pro 16 M5 Max 128GB", "MacBook Pro 16 M4 Max 128GB"]
+    x-axis ["MacBook Pro 16 M4 Max 48GB", "MacBook Pro 14 M5 Pro 48GB", "MacBook Pro 14 M2 Max 96GB", "MacBook Pro 14 M2 Max 64GB", "MacBook Pro 16 M5 Pro 48GB", "MacBook Pro 14 M3 Max 64GB", "MacBook Pro 14 M5 Pro 64GB", "MacBook Pro 16 M5 Max 48GB", "MacBook Pro 14 M4 Max 64GB", "MacBook Pro 16 M5 Pro 64GB", "MacBook Pro 16 M5 Max 64GB", "MacBook Pro 14 M5 Max 64GB", "MacBook Pro 14 M5 Max 128GB", "MacBook Pro 16 M5 Max 128GB", "MacBook Pro 16 M4 Max 128GB"]
     y-axis "USD" 2600 --> 6840
-    bar [3089.95, 3249.00, 3299.74, 3500.00, 3559.99, 3699.00, 3699.99, 3999.00, 4149.00, 4399.99, 4759.50, 5099.00, 5400.00, 6210.00, 6350.00]
+    bar [3089.95, 3099.00, 3299.74, 3500.00, 3559.99, 3599.99, 3699.00, 4149.00, 4399.99, 4599.00, 4659.00, 5099.00, 5400.00, 6210.00, 6350.00]
 ```
 
 #### Latest prices
 
 | Item | Spec | Store | Condition | Price | Change | As of | Basis | Link |
 |---|---|---|---|--:|--:|---|---|---|
-| MacBook Pro 16 M2 Max 64GB | 64GB RAM, 512GB SSD | eBay | used | **$1,574.99** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/900049870477) |
+| MacBook Pro 16 M2 Max 64GB | 64GB RAM, 512GB SSD | eBay | used | **$1,574.99** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/900049870477) |
 | MacBook Pro 16 M2 Max 64GB | 64GB RAM, 1TB SSD | eBay | refurbished | **$1,597.06** | — | 2026-11-23 | direct | [link](https://www.ebay.com/itm/880130330092) |
-| MacBook Pro 16 M1 Max 64GB | 64GB RAM, 1TB SSD | Amazon (third-party seller) | refurbished | **$1,649.00** | 🔻 $15.00 | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0CGMN3YNL) |
-| MacBook Pro 14 M2 Max 64GB | 64GB RAM, 1TB SSD | eBay | used | **$1,750.00** | 🔻 $4.99 | 2026-12-16 | direct | [link](https://www.ebay.com/itm/327501091185) |
+| MacBook Pro 16 M1 Max 64GB | 64GB RAM, 1TB SSD | Amazon (third-party seller) | refurbished | **$1,599.95** | 🔻 $49.05 | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0CGMN3YNL) |
+| MacBook Pro 14 M2 Max 64GB | 64GB RAM, 1TB SSD | eBay | used | **$1,740.00** | 🔻 $10.00 | 2026-12-17 | direct | [link](https://www.ebay.com/itm/327501091185) |
 | MacBook Pro 14 M1 Max 64GB | 64GB RAM, 2TB SSD | Amazon (third-party seller) | refurbished | **$1,779.99** | new | 2026-11-17 | direct | [link](https://www.amazon.com/dp/B0F8JNXBY4) |
 | MacBook Pro 14 M2 Max 64GB | 64GB RAM, 1TB SSD | eBay | refurbished | **$1,799.10** | — | 2026-12-04 | direct | [link](https://www.ebay.com/itm/237217852699) |
-| MacBook Pro 16 M2 Max 64GB | 64GB RAM, 1TB SSD | Amazon (third-party seller) | refurbished | **$2,099.00** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0FHP6C3BL) |
-| MacBook Pro 16 M4 Pro 48GB | 48GB RAM, 512GB SSD | Amazon (third-party seller) | refurbished | **$2,099.99** | 🔻 $50.00 | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0DNDH1W77) |
-| MacBook Pro 16 M2 Max 96GB | 96GB RAM, 1TB SSD | eBay | refurbished | **$2,388.60 🔥** | 🔻 $265.40 | 2026-12-16 | direct | [link](https://www.ebay.com/itm/237211685290) |
-| MacBook Pro 16 M3 Max 64GB | 64GB RAM, 1TB SSD | eBay | used | **$2,419.99** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/298598919121) |
-| MacBook Pro 14 M3 Max 64GB | 64GB RAM, 1TB SSD | eBay | refurbished | **$2,490.30** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/237209404983) |
+| MacBook Pro 16 M4 Pro 48GB | 48GB RAM, 512GB SSD | Amazon (third-party seller) | refurbished | **$1,999.00** | 🔻 $100.99 | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0DSFNC8GQ) |
+| MacBook Pro 16 M2 Max 64GB | 64GB RAM, 1TB SSD | Amazon (third-party seller) | refurbished | **$2,199.99** | 🔺 $100.99 | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0FHP6C3BL) |
+| MacBook Pro 16 M3 Max 64GB | 64GB RAM, 1TB SSD | eBay | used | **$2,419.99** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/298598919121) |
+| MacBook Pro 14 M3 Max 64GB | 64GB RAM, 1TB SSD | eBay | refurbished | **$2,490.30** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/237209404983) |
 | MacBook Pro 14 M2 Max 96GB | 96GB RAM, 2TB SSD, 12C CPU/38C GPU | eBay | refurbished | **$2,499.00** | 🔺 $8.70 | 2026-12-06 | direct | [link](https://www.ebay.com/itm/900140736857) |
 | MacBook Pro 16 M2 Max 96GB | 96GB RAM, 1TB SSD, 12C CPU/38C GPU | eBay | used | **$2,550.00** | 🔺 $275.00 | 2026-11-25 | direct | [link](https://www.ebay.com/itm/377674208539) |
 | MacBook Pro 14 M3 Max 64GB | 64GB RAM, 2TB SSD | eBay | used | **$2,599.99** | 🔺 $85.00 | 2026-12-15 | direct | [link](https://www.ebay.com/itm/227661838384) |
 | MacBook Pro 16 M3 Max 48GB | 48GB RAM, 1TB SSD | Amazon (third-party seller) | refurbished | **$2,609.00** | — | 2026-12-02 | direct | [link](https://www.amazon.com/dp/B0CVLM2532) |
+| MacBook Pro 14 M3 Max 96GB | 96GB RAM, 1TB SSD | eBay | refurbished | **$2,696.07 🔥** | 🔻 $93.03 | 2026-12-17 | direct | [link](https://www.ebay.com/itm/900170501326) |
 | MacBook Pro 16 M2 Max 96GB | 96GB RAM, 2TB SSD | Amazon (third-party seller) | refurbished | **$2,699.00** | — | 2026-12-15 | direct | [link](https://www.amazon.com/dp/B0HBM96LZS) |
 | MacBook Pro 16 M4 Pro 48GB | 48GB RAM, 512GB SSD, 14C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$2,719.00** | — | 2026-11-26 | direct | [link](https://www.apple.com/shop/product/fx2u3ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) |
-| MacBook Pro 14 M2 Max 96GB | 96GB RAM, 1TB SSD | eBay | used | **$2,744.99** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/307325196698) |
-| MacBook Pro 14 M3 Max 96GB | 96GB RAM | eBay | refurbished | **$2,789.10** | 🔻 $109.90 | 2026-12-16 | direct | [link](https://www.ebay.com/itm/336923502121) |
+| MacBook Pro 14 M2 Max 96GB | 96GB RAM, 1TB SSD | eBay | used | **$2,744.99** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/307325196698) |
 | MacBook Pro 16 M3 Max 64GB | 64GB RAM, 1TB SSD, 16C CPU/40C GPU | Amazon (third-party seller) | refurbished | **$2,899.00 🔥** | 🔻 $300.00 | 2026-12-14 | direct | [link](https://www.amazon.com/dp/B0F1Z7BR77) |
-| MacBook Pro 16 M3 Max 96GB | 96GB RAM | eBay | refurbished | **$2,924.10 🔥** | 🔻 $324.90 | 2026-12-16 | direct | [link](https://www.ebay.com/itm/237218206479) |
-| MacBook Pro 16 M4 Max 64GB | 64GB RAM, 1TB SSD | eBay | used | **$2,999.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/336943592892) |
-| MacBook Pro 14 M4 Max 64GB | 64GB RAM, 1TB SSD | eBay | refurbished | **$3,029.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/307335435375) |
-| MacBook Pro 16 M5 Pro 48GB | 48GB RAM, 1TB SSD, 18C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,059.00** | — | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/fge64ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) |
+| MacBook Pro 16 M3 Max 96GB | 96GB RAM | eBay | refurbished | **$2,924.10** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/237218206479) |
+| MacBook Pro 16 M2 Max 96GB | 96GB RAM, 2TB SSD | eBay | refurbished | **$2,968.20** | 🔺 $579.60 | 2026-12-17 | direct | [link](https://www.ebay.com/itm/237211688090) |
+| MacBook Pro 16 M4 Max 64GB | 64GB RAM, 1TB SSD | eBay | used | **$2,999.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/336943592892) |
+| MacBook Pro 14 M4 Max 64GB | 64GB RAM, 1TB SSD | eBay | refurbished | **$2,999.00** | 🔻 $30.00 | 2026-12-17 | direct | [link](https://www.ebay.com/itm/307335435375) |
+| MacBook Pro 16 M5 Pro 48GB | 48GB RAM, 1TB SSD, 18C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,059.00** | — | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/fge64ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) |
 | MacBook Pro 14 M4 Max 64GB | 64GB RAM, 1TB SSD | eBay | used | **$3,079.99** | — | 2026-12-14 | direct | [link](https://www.ebay.com/itm/298636560028) |
 | MacBook Pro 16 M4 Max 48GB | 48GB RAM, 1TB SSD, 16C CPU/40C GPU | Amazon (third-party seller) | new | **$3,089.95** | new | 2026-11-21 | direct | [link](https://www.amazon.com/dp/B0GSHHBP4M) |
+| MacBook Pro 14 M5 Pro 48GB | 48GB RAM, 1TB SSD, 15C CPU/16C GPU | Amazon (third-party seller) | new | **$3,099.00** | 🔻 $150.00 | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0GVKXD6F8) |
 | MacBook Pro 16 M4 Max 64GB | 64GB RAM, 1TB SSD | eBay | refurbished | **$3,151.80** | — | 2026-12-12 | direct | [link](https://www.ebay.com/itm/237211693652) |
 | MacBook Pro 16 M3 Max 128GB | 128GB RAM, 2TB SSD | eBay | refurbished | **$3,151.80 🔥** | 🔻 $1,648.19 | 2026-12-10 | direct | [link](https://www.ebay.com/itm/237209405178) |
-| MacBook Pro 14 M5 Pro 48GB | 48GB RAM, 1TB SSD, 15C CPU/16C GPU | Amazon (third-party seller) | new | **$3,249.00** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0H46QQ5KM) |
-| MacBook Pro 14 M4 Pro 48GB | 48GB RAM, 2TB SSD, 14C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,269.00** | — | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) |
+| MacBook Pro 14 M4 Pro 48GB | 48GB RAM, 2TB SSD, 14C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,269.00** | — | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) |
 | MacBook Pro 16 M4 Max 48GB | 48GB RAM, 1TB SSD | Amazon (third-party seller) | refurbished | **$3,272.00** | 🔺 $342.01 | 2026-11-19 | direct | [link](https://www.amazon.com/dp/B0DN25LGK8) |
-| MacBook Pro 14 M2 Max 96GB | 96GB RAM, 512GB SSD | eBay | new | **$3,299.74** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/227398467227) |
-| MacBook Pro 14 M5 Pro 48GB | 48GB RAM, 2TB SSD, 18C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,359.00** | — | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/g1mm3ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) |
+| MacBook Pro 14 M2 Max 96GB | 96GB RAM, 512GB SSD | eBay | new | **$3,299.74** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/227398467227) |
+| MacBook Pro 14 M5 Pro 48GB | 48GB RAM, 2TB SSD, 18C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,359.00** | — | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/g1mm3ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) |
 | MacBook Pro 16 M4 Max 64GB | 64GB RAM, 1TB SSD | Amazon (third-party seller) | refurbished | **$3,429.99** | 🔺 $130.04 | 2026-12-04 | direct | [link](https://www.amazon.com/dp/B0F1KYQBXN) |
-| MacBook Pro 14 M2 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$3,500.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/375011618605) |
-| MacBook Pro 14 M3 Max 128GB | 128GB RAM | eBay | refurbished | **$3,558.60** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/237217850842) |
+| MacBook Pro 14 M2 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$3,500.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/375011618605) |
+| MacBook Pro 14 M3 Max 128GB | 128GB RAM | eBay | refurbished | **$3,558.60** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/237217850842) |
 | MacBook Pro 16 M5 Pro 48GB | 48GB RAM, 1TB SSD, 18C CPU/20C GPU | Amazon | new | **$3,559.99 🔥** | new | 2026-12-09 | direct | [link](https://www.amazon.com/dp/B0GR11PFM2) |
+| MacBook Pro 14 M3 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$3,599.99 🔥** | 🔻 $100.00 | 2026-12-17 | direct | [link](https://www.ebay.com/itm/236127680110) |
 | MacBook Pro 14 M5 Pro 64GB | 64GB RAM, 1TB SSD | Amazon (third-party seller) | new | **$3,699.00** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0GVPWTR1T) |
-| MacBook Pro 16 M3 Max 128GB | 128GB RAM, 2TB SSD, 16C CPU/40C GPU | eBay | used | **$3,699.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/801036779355) |
-| MacBook Pro 14 M3 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$3,699.99** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/236127680110) |
+| MacBook Pro 16 M3 Max 128GB | 128GB RAM, 2TB SSD, 16C CPU/40C GPU | eBay | used | **$3,699.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/801036779355) |
 | MacBook Pro 16 M4 Max 48GB | 48GB RAM, 1TB SSD, 16C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$3,739.00** | — | 2026-11-26 | direct | [link](https://www.apple.com/shop/product/fx313ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Max-Chip-with-16%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black) |
 | MacBook Pro 14 M3 Max 128GB | 128GB RAM, 1TB SSD | eBay | used | **$3,799.00** | — | 2026-12-15 | direct | [link](https://www.ebay.com/itm/960304730873) |
-| MacBook Pro 16 M5 Pro 64GB | 64GB RAM, 2TB SSD, 18C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,819.00** | 🔻 $130.00 | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/g1mw3ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) |
+| MacBook Pro 16 M5 Pro 64GB | 64GB RAM, 2TB SSD, 18C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$3,949.00** | 🔺 $130.00 | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/g1n08ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) |
 | MacBook Pro 16 M3 Max 96GB | 96GB RAM, 1TB SSD | eBay | used | **$3,990.00** | — | 2026-11-27 | direct | [link](https://www.ebay.com/itm/277060197180) |
-| MacBook Pro 16 M5 Pro 64GB | 64GB RAM, 1TB SSD, 18C CPU/20C GPU | Amazon (third-party seller) | new | **$3,999.00 🔥** | 🔻 $600.00 | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0GYZWRQMH) |
-| MacBook Pro 16 M5 Pro 48GB | 48GB RAM, 2TB SSD, 18C CPU/20C GPU | Amazon (third-party seller) | new | **$4,099.00** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0GV5ZCZ44) |
-| MacBook Pro 14 M5 Max 48GB | 48GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$4,119.00** | — | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/g1mkfll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) |
+| MacBook Pro 16 M5 Pro 48GB | 48GB RAM, 2TB SSD, 18C CPU/20C GPU | Amazon (third-party seller) | new | **$4,099.00** | — | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0GV5ZCZ44) |
 | MacBook Pro 16 M5 Max 48GB | 48GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon | new | **$4,149.00** | 🔻 $350.00 | 2026-11-18 | direct | [link](https://www.amazon.com/dp/B0GR1G6V6H) |
-| MacBook Pro 16 M5 Max 48GB | 48GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$4,249.00** | — | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) |
+| MacBook Pro 16 M5 Max 48GB | 48GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$4,249.00** | — | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) |
 | MacBook Pro 14 M4 Max 128GB | 128GB RAM, 2TB SSD | eBay | refurbished | **$4,249.80** | — | 2026-12-05 | direct | [link](https://www.ebay.com/itm/336919748540) |
-| MacBook Pro 14 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | eBay | refurbished | **$4,269.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/307285973817) |
+| MacBook Pro 14 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | eBay | refurbished | **$4,269.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/307285973817) |
 | MacBook Pro 14 M4 Max 64GB | 64GB RAM, 4TB SSD | eBay | new | **$4,399.99** | — | 2026-12-09 | direct | [link](https://www.ebay.com/itm/820343708882) |
 | MacBook Pro 14 M5 Pro 64GB | 64GB RAM, 4TB SSD, 18C CPU/20C GPU | Apple (Certified Refurbished) | refurbished | **$4,419.00** | — | 2026-12-13 | direct | [link](https://www.apple.com/shop/product/g1mm8ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black) |
-| MacBook Pro 16 M4 Max 128GB | 128GB RAM, 1TB SSD | eBay | used | **$4,449.99 🔥** | 🔻 $1,550.01 | 2026-12-11 | direct | [link](https://www.ebay.com/itm/257893657509) |
 | MacBook Pro 14 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$4,459.00** | — | 2026-12-12 | direct | [link](https://www.apple.com/shop/product/g1mklll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) |
 | MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD | eBay | refurbished | **$4,499.00** | — | 2026-12-12 | direct | [link](https://www.ebay.com/itm/336919749162) |
 | MacBook Pro 16 M4 Max 128GB | 128GB RAM, 2TB SSD | eBay | refurbished | **$4,499.00 🔥** | 🔻 $500.00 | 2026-12-16 | direct | [link](https://www.ebay.com/itm/336938938077) |
-| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD | eBay | used | **$4,499.99** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/237218226855) |
-| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$4,589.00 🔥** | 🔻 $980.00 | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/g1mybll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) |
-| MacBook Pro 14 M4 Max 128GB | 128GB RAM, 2TB SSD | eBay | used | **$4,600.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/860183351308) |
-| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$4,759.50** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/127952390214) |
+| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD | eBay | used | **$4,499.99** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/237218226855) |
+| MacBook Pro 16 M5 Pro 64GB | 64GB RAM, 1TB SSD, 18C CPU/20C GPU | Amazon (third-party seller) | new | **$4,599.00** | 🔺 $600.00 | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0H7Z68CLL) |
+| MacBook Pro 14 M4 Max 128GB | 128GB RAM, 2TB SSD | eBay | used | **$4,600.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/860183351308) |
+| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$4,659.00** | 🔻 $100.50 | 2026-12-17 | direct | [link](https://www.ebay.com/itm/128256176634) |
+| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$4,719.00** | 🔺 $130.00 | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/g1n24ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black) |
+| MacBook Pro 14 M5 Max 48GB | 48GB RAM, 4TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$4,839.00** | 🔺 $720.00 | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/g1mngll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black) |
 | MacBook Pro 16 M5 Max 48GB | 48GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$4,941.00** | — | 2026-12-07 | direct | [link](https://www.amazon.com/dp/B0GR17WKN3) |
-| MacBook Pro 14 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$5,099.00** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0GWS9J8KY) |
-| MacBook Pro 14 M5 Max 128GB | 128GB RAM, 2TB SSD | eBay | new | **$5,400.00 🔥** | 🔻 $2,099.00 | 2026-12-16 | direct | [link](https://www.ebay.com/itm/840225249304) |
-| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | eBay | used | **$5,750.00** | 🔻 $150.00 | 2026-12-16 | direct | [link](https://www.ebay.com/itm/147730189888) |
+| MacBook Pro 14 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$5,099.00** | — | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0GWS9J8KY) |
+| MacBook Pro 14 M5 Max 128GB | 128GB RAM, 2TB SSD | eBay | new | **$5,400.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/840225249304) |
+| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$5,499.00** | 🔻 $300.99 | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0GV53HBZ5) |
+| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | eBay | used | **$5,750.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/147730189888) |
 | MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD | eBay | refurbished | **$5,769.00** | — | 2026-12-11 | direct | [link](https://www.ebay.com/itm/900153781962) |
-| MacBook Pro 14 M5 Max 128GB | 128GB RAM, 2TB SSD | eBay | used | **$5,799.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/880023866326) |
-| MacBook Pro 16 M5 Max 64GB | 64GB RAM, 2TB SSD | Amazon (third-party seller) | new | **$5,799.99** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0HS24RGVZ) |
+| MacBook Pro 14 M5 Max 128GB | 128GB RAM, 2TB SSD | eBay | used | **$5,799.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/880023866326) |
 | MacBook Pro 14 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$5,819.00** | — | 2026-12-12 | direct | [link](https://www.apple.com/shop/product/g1mk5ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) |
-| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$5,949.00 🔥** | 🔻 $2,680.00 | 2026-12-16 | direct | [link](https://www.apple.com/shop/product/g1myell/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) |
-| MacBook Pro 14 M5 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$5,999.99** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/307212063187) |
-| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD | eBay | new | **$6,210.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/227610055525) |
-| MacBook Pro 16 M4 Max 128GB | 128GB RAM, 8TB SSD | eBay | new | **$6,350.00** | — | 2026-12-16 | direct | [link](https://www.ebay.com/itm/237207082090) |
-| MacBook Pro 14 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$6,699.00** | — | 2026-12-14 | direct | [link](https://www.amazon.com/dp/B0GZ4SQXGD) |
-| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$6,999.00** | — | 2026-12-16 | direct | [link](https://www.amazon.com/dp/B0GV1GX1F7) |
+| MacBook Pro 14 M5 Max 64GB | 64GB RAM, 2TB SSD | eBay | new | **$5,999.99** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/307212063187) |
+| MacBook Pro 16 M4 Max 128GB | 128GB RAM, 4TB SSD | eBay | used | **$6,000.00** | 🔺 $1,550.01 | 2026-12-17 | direct | [link](https://www.ebay.com/itm/366790976242) |
+| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD | eBay | new | **$6,210.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/227610055525) |
+| MacBook Pro 16 M4 Max 128GB | 128GB RAM, 8TB SSD | eBay | new | **$6,350.00** | — | 2026-12-17 | direct | [link](https://www.ebay.com/itm/237207082090) |
+| MacBook Pro 14 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$6,699.00** | — | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0GZ4SQXGD) |
+| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 4TB SSD, 18C CPU/40C GPU | Apple (Certified Refurbished) | refurbished | **$6,799.00** | 🔺 $850.00 | 2026-12-17 | direct | [link](https://www.apple.com/shop/product/g1myfll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) |
+| MacBook Pro 16 M5 Max 128GB | 128GB RAM, 2TB SSD, 18C CPU/40C GPU | Amazon (third-party seller) | new | **$6,999.00** | — | 2026-12-17 | direct | [link](https://www.amazon.com/dp/B0GV1GX1F7) |
 
 <details>
 <summary><b>MacBooks: price history</b></summary>
@@ -1711,10 +1738,11 @@ Low $1,779.99 · High $1,779.99 · 1 entry
 | 2026-11-17 | [$1,779.99](https://www.amazon.com/dp/B0F8JNXBY4) | direct |
 
 ##### MacBook Pro 14 M2 Max 64GB — eBay (new)
-Low $3,500.00 · High $3,500.00 · 29 entries
+Low $3,500.00 · High $3,500.00 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,500.00](https://www.ebay.com/itm/375011618605) | direct |
 | 2026-12-16 | [$3,500.00](https://www.ebay.com/itm/375011618605) | direct |
 | 2026-12-15 | [$3,500.00](https://www.ebay.com/itm/375011618605) | direct |
 | 2026-12-14 | [$3,500.00](https://www.ebay.com/itm/375011618605) | direct |
@@ -1756,10 +1784,11 @@ Low $1,799.10 · High $1,799.10 · 4 entries
 | 2026-12-01 | [$1,799.10](https://www.ebay.com/itm/237217852699) | direct |
 
 ##### MacBook Pro 14 M2 Max 64GB — eBay (used)
-Low $1,649.99 · High $1,894.99 · 25 entries
+Low $1,649.99 · High $1,894.99 · 26 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,740.00](https://www.ebay.com/itm/327501091185) | direct |
 | 2026-12-16 | [$1,750.00](https://www.ebay.com/itm/327501091185) | direct |
 | 2026-12-15 | [$1,754.99](https://www.ebay.com/itm/307161299385) | direct |
 | 2026-12-14 | [$1,769.95](https://www.ebay.com/itm/327501091185) | direct |
@@ -1787,10 +1816,11 @@ Low $1,649.99 · High $1,894.99 · 25 entries
 | 2026-11-18 | [$1,834.99](https://www.ebay.com/itm/298656791108) | direct |
 
 ##### MacBook Pro 14 M2 Max 96GB — eBay (new)
-Low $3,299.74 · High $3,299.74 · 29 entries
+Low $3,299.74 · High $3,299.74 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,299.74](https://www.ebay.com/itm/227398467227) | direct |
 | 2026-12-16 | [$3,299.74](https://www.ebay.com/itm/227398467227) | direct |
 | 2026-12-15 | [$3,299.74](https://www.ebay.com/itm/227398467227) | direct |
 | 2026-12-14 | [$3,299.74](https://www.ebay.com/itm/227398467227) | direct |
@@ -1832,10 +1862,11 @@ Low $2,236.50 · High $2,499.00 · 4 entries
 | 2026-11-28 | [$2,236.50](https://www.ebay.com/itm/237211683001) | direct |
 
 ##### MacBook Pro 14 M2 Max 96GB — eBay (used)
-Low $2,744.99 · High $3,499.99 · 18 entries
+Low $2,744.99 · High $3,499.99 · 19 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,744.99](https://www.ebay.com/itm/307325196698) | direct |
 | 2026-12-16 | [$2,744.99](https://www.ebay.com/itm/307325196698) | direct |
 | 2026-12-15 | [$2,744.99](https://www.ebay.com/itm/307325196698) | direct |
 | 2026-12-14 | [$2,744.99](https://www.ebay.com/itm/307325196698) | direct |
@@ -1856,10 +1887,11 @@ Low $2,744.99 · High $3,499.99 · 18 entries
 | 2026-11-18 | [$3,499.99](https://www.ebay.com/itm/960183817160) | direct |
 
 ##### MacBook Pro 14 M3 Max 128GB — eBay (refurbished)
-Low $3,558.60 · High $3,558.60 · 16 entries
+Low $3,558.60 · High $3,558.60 · 17 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,558.60](https://www.ebay.com/itm/237217850842) | direct |
 | 2026-12-16 | [$3,558.60](https://www.ebay.com/itm/237217850842) | direct |
 | 2026-12-12 | [$3,558.60](https://www.ebay.com/itm/237217850842) | direct |
 | 2026-12-11 | [$3,558.60](https://www.ebay.com/itm/237217850842) | direct |
@@ -1897,10 +1929,11 @@ Low $3,799.00 · High $3,849.00 · 13 entries
 | 2026-11-18 | [$3,849.00](https://www.ebay.com/itm/960188540623) | direct |
 
 ##### MacBook Pro 14 M3 Max 64GB — eBay (new)
-Low $3,699.99 · High $4,299.99 · 29 entries
+Low $3,599.99 · High $4,299.99 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,599.99](https://www.ebay.com/itm/236127680110) | direct |
 | 2026-12-16 | [$3,699.99](https://www.ebay.com/itm/236127680110) | direct |
 | 2026-12-15 | [$3,699.99](https://www.ebay.com/itm/236127680110) | direct |
 | 2026-12-14 | [$3,799.99](https://www.ebay.com/itm/236127680110) | direct |
@@ -1932,10 +1965,11 @@ Low $3,699.99 · High $4,299.99 · 29 entries
 | 2026-11-18 | [$4,299.99](https://www.ebay.com/itm/236127680110) | direct |
 
 ##### MacBook Pro 14 M3 Max 64GB — eBay (refurbished)
-Low $2,196.00 · High $2,490.30 · 18 entries
+Low $2,196.00 · High $2,490.30 · 19 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,490.30](https://www.ebay.com/itm/237209404983) | direct |
 | 2026-12-16 | [$2,490.30](https://www.ebay.com/itm/237209404983) | direct |
 | 2026-12-12 | [$2,490.30](https://www.ebay.com/itm/237209404983) | direct |
 | 2026-12-11 | [$2,490.30](https://www.ebay.com/itm/237209404983) | direct |
@@ -1973,10 +2007,11 @@ Low $2,514.99 · High $2,599.99 · 11 entries
 | 2026-11-18 | [$2,514.99](https://www.ebay.com/itm/298665135818) | direct |
 
 ##### MacBook Pro 14 M3 Max 96GB — eBay (refurbished)
-Low $2,789.10 · High $3,099.00 · 16 entries
+Low $2,696.07 · High $3,099.00 · 17 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,696.07](https://www.ebay.com/itm/900170501326) | direct |
 | 2026-12-16 | [$2,789.10](https://www.ebay.com/itm/336923502121) | direct |
 | 2026-12-15 | [$2,899.00](https://www.ebay.com/itm/900170501326) | direct |
 | 2026-12-14 | [$3,099.00](https://www.ebay.com/itm/336923502121) | direct |
@@ -2009,10 +2044,11 @@ Low $3,405.60 · High $4,249.80 · 8 entries
 | 2026-11-28 | [$3,405.60](https://www.ebay.com/itm/237211693940) | direct |
 
 ##### MacBook Pro 14 M4 Max 128GB — eBay (used)
-Low $4,199.00 · High $4,700.00 · 21 entries
+Low $4,199.00 · High $4,700.00 · 22 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,600.00](https://www.ebay.com/itm/860183351308) | direct |
 | 2026-12-16 | [$4,600.00](https://www.ebay.com/itm/860183351308) | direct |
 | 2026-12-15 | [$4,600.00](https://www.ebay.com/itm/860183351308) | direct |
 | 2026-12-14 | [$4,680.00](https://www.ebay.com/itm/327507302850) | direct |
@@ -2064,10 +2100,11 @@ Low $4,399.99 · High $4,499.99 · 22 entries
 | 2026-11-18 | [$4,499.99](https://www.ebay.com/itm/820343708882) | direct |
 
 ##### MacBook Pro 14 M4 Max 64GB — eBay (refurbished)
-Low $2,609.10 · High $3,050.10 · 20 entries
+Low $2,609.10 · High $3,050.10 · 21 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,999.00](https://www.ebay.com/itm/307335435375) | direct |
 | 2026-12-16 | [$3,029.00](https://www.ebay.com/itm/307335435375) | direct |
 | 2026-12-15 | [$3,029.00](https://www.ebay.com/itm/307335435375) | direct |
 | 2026-12-12 | [$3,050.10](https://www.ebay.com/itm/237082123940) | direct |
@@ -2105,10 +2142,11 @@ Low $3,079.99 · High $3,079.99 · 9 entries
 | 2026-11-18 | [$3,079.99](https://www.ebay.com/itm/298636560028) | direct |
 
 ##### MacBook Pro 14 M4 Pro 48GB — Apple (Certified Refurbished) (refurbished)
-Low $3,269.00 · High $3,269.00 · 30 entries
+Low $3,269.00 · High $3,269.00 · 31 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-16 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-15 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-14 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
@@ -2138,13 +2176,13 @@ Low $3,269.00 · High $3,269.00 · 30 entries
 | 2026-11-20 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-11-19 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-11-18 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
-| 2026-11-17 | [$3,269.00](https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 
 ##### MacBook Pro 14 M5 Max 128GB — Amazon (third-party seller) (new)
-Low $6,699.00 · High $6,699.00 · 13 entries
+Low $6,699.00 · High $6,699.00 · 14 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$6,699.00](https://www.amazon.com/dp/B0GZ4SQXGD) | direct |
 | 2026-12-14 | [$6,699.00](https://www.amazon.com/dp/B0GZ4SQXGD) | direct |
 | 2026-12-13 | [$6,699.00](https://www.amazon.com/dp/B0GZ4SQXGD) | direct |
 | 2026-12-12 | [$6,699.00](https://www.amazon.com/dp/B0GZ4SQXGD) | direct |
@@ -2172,10 +2210,11 @@ Low $5,689.00 · High $8,369.00 · 6 entries
 | 2026-11-19 | [$8,369.00](https://www.apple.com/shop/product/g1mk9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) | direct |
 
 ##### MacBook Pro 14 M5 Max 128GB — eBay (new)
-Low $5,400.00 · High $7,499.00 · 29 entries
+Low $5,400.00 · High $7,499.00 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$5,400.00](https://www.ebay.com/itm/840225249304) | direct |
 | 2026-12-16 | [$5,400.00](https://www.ebay.com/itm/840225249304) | direct |
 | 2026-12-15 | [$7,499.00](https://www.ebay.com/itm/880034667493) | direct |
 | 2026-12-14 | [$6,899.00](https://www.ebay.com/itm/940053163792) | direct |
@@ -2207,10 +2246,11 @@ Low $5,400.00 · High $7,499.00 · 29 entries
 | 2026-11-18 | [$6,899.00](https://www.ebay.com/itm/940053163792) | direct |
 
 ##### MacBook Pro 14 M5 Max 128GB — eBay (used)
-Low $4,999.99 · High $5,899.00 · 29 entries
+Low $4,999.99 · High $5,899.00 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$5,799.00](https://www.ebay.com/itm/880023866326) | direct |
 | 2026-12-16 | [$5,799.00](https://www.ebay.com/itm/880023866326) | direct |
 | 2026-12-15 | [$5,799.00](https://www.ebay.com/itm/880023866326) | direct |
 | 2026-12-14 | [$5,799.00](https://www.ebay.com/itm/880023866326) | direct |
@@ -2242,10 +2282,11 @@ Low $4,999.99 · High $5,899.00 · 29 entries
 | 2026-11-18 | [$5,899.00](https://www.ebay.com/itm/880023866326) | direct |
 
 ##### MacBook Pro 14 M5 Max 48GB — Apple (Certified Refurbished) (refurbished)
-Low $3,989.00 · High $4,119.00 · 16 entries
+Low $3,989.00 · High $4,839.00 · 17 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,839.00](https://www.apple.com/shop/product/g1mngll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black) | direct |
 | 2026-12-16 | [$4,119.00](https://www.apple.com/shop/product/g1mkfll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) | direct |
 | 2026-12-15 | [$4,119.00](https://www.apple.com/shop/product/g1mkfll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) | direct |
 | 2026-12-14 | [$4,119.00](https://www.apple.com/shop/product/g1mkfll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) | direct |
@@ -2264,10 +2305,11 @@ Low $3,989.00 · High $4,119.00 · 16 entries
 | 2026-11-19 | [$4,119.00](https://www.apple.com/shop/product/g1mkfll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) | direct |
 
 ##### MacBook Pro 14 M5 Max 64GB — Amazon (third-party seller) (new)
-Low $5,099.00 · High $5,249.00 · 27 entries
+Low $5,099.00 · High $5,249.00 · 28 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$5,099.00](https://www.amazon.com/dp/B0GWS9J8KY) | direct |
 | 2026-12-16 | [$5,099.00](https://www.amazon.com/dp/B0GWS9J8KY) | direct |
 | 2026-12-15 | [$5,099.00](https://www.amazon.com/dp/B0GWS9J8KY) | direct |
 | 2026-12-14 | [$5,249.00](https://www.amazon.com/dp/B0H5JNFY5W) | direct |
@@ -2309,10 +2351,11 @@ Low $4,329.00 · High $5,179.00 · 6 entries
 | 2026-11-19 | [$5,179.00](https://www.apple.com/shop/product/g1mnmll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black) | direct |
 
 ##### MacBook Pro 14 M5 Max 64GB — eBay (new)
-Low $4,999.00 · High $5,999.99 · 29 entries
+Low $4,999.00 · High $5,999.99 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$5,999.99](https://www.ebay.com/itm/307212063187) | direct |
 | 2026-12-16 | [$5,999.99](https://www.ebay.com/itm/307212063187) | direct |
 | 2026-12-15 | [$5,999.99](https://www.ebay.com/itm/307212063187) | direct |
 | 2026-12-14 | [$5,999.99](https://www.ebay.com/itm/307212063187) | direct |
@@ -2344,10 +2387,11 @@ Low $4,999.00 · High $5,999.99 · 29 entries
 | 2026-11-18 | [$5,999.99](https://www.ebay.com/itm/307212063187) | direct |
 
 ##### MacBook Pro 14 M5 Max 64GB — eBay (refurbished)
-Low $4,249.00 · High $4,699.99 · 29 entries
+Low $4,249.00 · High $4,699.99 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,269.00](https://www.ebay.com/itm/307285973817) | direct |
 | 2026-12-16 | [$4,269.00](https://www.ebay.com/itm/307285973817) | direct |
 | 2026-12-15 | [$4,269.00](https://www.ebay.com/itm/307285973817) | direct |
 | 2026-12-14 | [$4,249.00](https://www.ebay.com/itm/307285973817) | direct |
@@ -2379,10 +2423,11 @@ Low $4,249.00 · High $4,699.99 · 29 entries
 | 2026-11-18 | [$4,699.99](https://www.ebay.com/itm/900086415863) | direct |
 
 ##### MacBook Pro 14 M5 Pro 48GB — Amazon (third-party seller) (new)
-Low $3,072.00 · High $3,599.00 · 30 entries
+Low $3,072.00 · High $3,599.00 · 31 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,099.00](https://www.amazon.com/dp/B0GVKXD6F8) | direct |
 | 2026-12-16 | [$3,249.00](https://www.amazon.com/dp/B0H46QQ5KM) | direct |
 | 2026-12-15 | [$3,249.00](https://www.amazon.com/dp/B0H46QQ5KM) | direct |
 | 2026-12-14 | [$3,249.00](https://www.amazon.com/dp/B0H46QQ5KM) | direct |
@@ -2412,13 +2457,13 @@ Low $3,072.00 · High $3,599.00 · 30 entries
 | 2026-11-20 | [$3,599.00](https://www.amazon.com/dp/B0H46QQ5KM) | direct |
 | 2026-11-19 | [$3,599.00](https://www.amazon.com/dp/B0H46QQ5KM) | direct |
 | 2026-11-18 | [$3,239.10](https://www.amazon.com/dp/B0H4FDN7Y4) | direct |
-| 2026-11-17 | [$3,239.09](https://www.amazon.com/dp/B0H46QQ5KM) | direct |
 
 ##### MacBook Pro 14 M5 Pro 48GB — Apple (Certified Refurbished) (refurbished)
-Low $2,629.00 · High $3,359.00 · 20 entries
+Low $2,629.00 · High $3,359.00 · 21 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,359.00](https://www.apple.com/shop/product/g1mm3ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-16 | [$3,359.00](https://www.apple.com/shop/product/g1mm3ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-15 | [$3,359.00](https://www.apple.com/shop/product/g1mm3ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-14 | [$3,359.00](https://www.apple.com/shop/product/g1mm3ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
@@ -2486,10 +2531,11 @@ Low $3,699.00 · High $4,419.00 · 5 entries
 | 2026-12-09 | [$3,699.00](https://www.apple.com/shop/product/g1mm7ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 
 ##### MacBook Pro 16 M1 Max 64GB — Amazon (third-party seller) (refurbished)
-Low $1,358.27 · High $1,666.95 · 26 entries
+Low $1,358.27 · High $1,666.95 · 27 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,599.95](https://www.amazon.com/dp/B0CGMN3YNL) | direct |
 | 2026-12-16 | [$1,649.00](https://www.amazon.com/dp/B0CGMN3YNL) | direct |
 | 2026-12-15 | [$1,664.00](https://www.amazon.com/dp/B0CGMN3YNL) | direct |
 | 2026-12-14 | [$1,649.00](https://www.amazon.com/dp/B0CGMN3YNL) | direct |
@@ -2518,10 +2564,11 @@ Low $1,358.27 · High $1,666.95 · 26 entries
 | 2026-11-17 | [$1,654.00](https://www.amazon.com/dp/B0CLJTSXHF) | direct |
 
 ##### MacBook Pro 16 M2 Max 64GB — Amazon (third-party seller) (refurbished)
-Low $2,099.00 · High $2,488.80 · 19 entries
+Low $2,099.00 · High $2,488.80 · 20 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,199.99](https://www.amazon.com/dp/B0FHP6C3BL) | direct |
 | 2026-12-16 | [$2,099.00](https://www.amazon.com/dp/B0FHP6C3BL) | direct |
 | 2026-12-15 | [$2,099.00](https://www.amazon.com/dp/B0FHP6C3BL) | direct |
 | 2026-12-12 | [$2,488.80](https://www.amazon.com/dp/B0FHP6C3BL) | direct |
@@ -2552,10 +2599,11 @@ Low $1,597.06 · High $1,597.06 · 3 entries
 | 2026-11-21 | [$1,597.06](https://www.ebay.com/itm/880130330092) | direct |
 
 ##### MacBook Pro 16 M2 Max 64GB — eBay (used)
-Low $1,299.00 · High $1,794.99 · 26 entries
+Low $1,299.00 · High $1,794.99 · 27 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,574.99](https://www.ebay.com/itm/900049870477) | direct |
 | 2026-12-16 | [$1,574.99](https://www.ebay.com/itm/900049870477) | direct |
 | 2026-12-15 | [$1,574.99](https://www.ebay.com/itm/900049870477) | direct |
 | 2026-12-14 | [$1,794.99](https://www.ebay.com/itm/900086487857) | direct |
@@ -2609,10 +2657,11 @@ Low $2,699.00 · High $2,899.00 · 19 entries
 | 2026-11-27 | [$2,899.00](https://www.amazon.com/dp/B0HBM96LZS) | direct |
 
 ##### MacBook Pro 16 M2 Max 96GB — eBay (refurbished)
-Low $2,388.60 · High $2,999.99 · 24 entries
+Low $2,388.60 · High $2,999.99 · 25 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,968.20](https://www.ebay.com/itm/237211688090) | direct |
 | 2026-12-16 | [$2,388.60](https://www.ebay.com/itm/237211685290) | direct |
 | 2026-12-15 | [$2,654.00](https://www.ebay.com/itm/237211685290) | direct |
 | 2026-12-14 | [$2,654.00](https://www.ebay.com/itm/237211685290) | direct |
@@ -2672,10 +2721,11 @@ Low $3,151.80 · High $5,279.99 · 16 entries
 | 2026-11-20 | [$5,279.99](https://www.ebay.com/itm/287021044469) | direct |
 
 ##### MacBook Pro 16 M3 Max 128GB — eBay (used)
-Low $3,550.00 · High $4,499.00 · 13 entries
+Low $3,550.00 · High $4,499.00 · 14 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,699.00](https://www.ebay.com/itm/801036779355) | direct |
 | 2026-12-16 | [$3,699.00](https://www.ebay.com/itm/801036779355) | direct |
 | 2026-12-15 | [$3,699.00](https://www.ebay.com/itm/801036779355) | direct |
 | 2026-12-14 | [$3,699.00](https://www.ebay.com/itm/801036779355) | direct |
@@ -2722,10 +2772,11 @@ Low $2,899.00 · High $3,199.00 · 17 entries
 | 2026-11-17 | [$3,199.00](https://www.amazon.com/dp/B0F1Z7BR77) | direct |
 
 ##### MacBook Pro 16 M3 Max 64GB — eBay (used)
-Low $2,300.00 · High $2,419.99 · 29 entries
+Low $2,300.00 · High $2,419.99 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,419.99](https://www.ebay.com/itm/298598919121) | direct |
 | 2026-12-16 | [$2,419.99](https://www.ebay.com/itm/298598919121) | direct |
 | 2026-12-15 | [$2,419.99](https://www.ebay.com/itm/298598919121) | direct |
 | 2026-12-14 | [$2,419.99](https://www.ebay.com/itm/298598919121) | direct |
@@ -2757,10 +2808,11 @@ Low $2,300.00 · High $2,419.99 · 29 entries
 | 2026-11-18 | [$2,419.99](https://www.ebay.com/itm/298598919121) | direct |
 
 ##### MacBook Pro 16 M3 Max 96GB — eBay (refurbished)
-Low $2,924.10 · High $3,249.00 · 19 entries
+Low $2,924.10 · High $3,249.00 · 20 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,924.10](https://www.ebay.com/itm/237218206479) | direct |
 | 2026-12-16 | [$2,924.10](https://www.ebay.com/itm/237218206479) | direct |
 | 2026-12-15 | [$3,249.00](https://www.ebay.com/itm/237218206479) | direct |
 | 2026-12-14 | [$3,249.00](https://www.ebay.com/itm/237218206479) | direct |
@@ -2798,10 +2850,11 @@ Low $3,990.00 · High $3,990.00 · 10 entries
 | 2026-11-18 | [$3,990.00](https://www.ebay.com/itm/277060197180) | direct |
 
 ##### MacBook Pro 16 M4 Max 128GB — eBay (new)
-Low $4,499.00 · High $6,749.00 · 22 entries
+Low $4,499.00 · High $6,749.00 · 23 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$6,350.00](https://www.ebay.com/itm/237207082090) | direct |
 | 2026-12-16 | [$6,350.00](https://www.ebay.com/itm/237207082090) | direct |
 | 2026-12-15 | [$6,350.00](https://www.ebay.com/itm/237207082090) | direct |
 | 2026-12-14 | [$6,375.00](https://www.ebay.com/itm/237207082090) | direct |
@@ -2846,10 +2899,11 @@ Low $3,558.60 · High $4,999.00 · 14 entries
 | 2026-11-27 | [$4,249.80](https://www.ebay.com/itm/237209404026) | direct |
 
 ##### MacBook Pro 16 M4 Max 128GB — eBay (used)
-Low $4,390.00 · High $6,000.00 · 15 entries
+Low $4,390.00 · High $6,000.00 · 16 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$6,000.00](https://www.ebay.com/itm/366790976242) | direct |
 | 2026-12-11 | [$4,449.99](https://www.ebay.com/itm/257893657509) | direct |
 | 2026-12-10 | [$6,000.00](https://www.ebay.com/itm/366790976242) | direct |
 | 2026-12-09 | [$6,000.00](https://www.ebay.com/itm/366790976242) | direct |
@@ -2927,10 +2981,11 @@ Low $3,059.10 · High $3,199.00 · 19 entries
 | 2026-11-18 | [$3,097.00](https://www.ebay.com/itm/366748286165) | direct |
 
 ##### MacBook Pro 16 M4 Max 64GB — eBay (used)
-Low $2,950.00 · High $3,299.99 · 11 entries
+Low $2,950.00 · High $3,299.99 · 12 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$2,999.00](https://www.ebay.com/itm/336943592892) | direct |
 | 2026-12-16 | [$2,999.00](https://www.ebay.com/itm/336943592892) | direct |
 | 2026-12-15 | [$2,999.00](https://www.ebay.com/itm/336942176178) | direct |
 | 2026-12-14 | [$3,199.99](https://www.ebay.com/itm/327500182019) | direct |
@@ -2944,10 +2999,11 @@ Low $2,950.00 · High $3,299.99 · 11 entries
 | 2026-11-18 | [$2,950.00](https://www.ebay.com/itm/168860884127) | direct |
 
 ##### MacBook Pro 16 M4 Pro 48GB — Amazon (third-party seller) (refurbished)
-Low $1,999.00 · High $2,474.99 · 27 entries
+Low $1,999.00 · High $2,474.99 · 28 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$1,999.00](https://www.amazon.com/dp/B0DSFNC8GQ) | direct |
 | 2026-12-16 | [$2,099.99](https://www.amazon.com/dp/B0DNDH1W77) | direct |
 | 2026-12-15 | [$2,149.99](https://www.amazon.com/dp/B0DNDH1W77) | direct |
 | 2026-12-14 | [$2,199.00](https://www.amazon.com/dp/B0DSFNC8GQ) | direct |
@@ -2985,10 +3041,11 @@ Low $2,719.00 · High $2,719.00 · 2 entries
 | 2026-11-24 | [$2,719.00](https://www.apple.com/shop/product/fx2u3ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) | direct |
 
 ##### MacBook Pro 16 M5 Max 128GB — Amazon (third-party seller) (new)
-Low $6,999.00 · High $7,699.99 · 30 entries
+Low $6,999.00 · High $7,699.99 · 31 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$6,999.00](https://www.amazon.com/dp/B0GV1GX1F7) | direct |
 | 2026-12-16 | [$6,999.00](https://www.amazon.com/dp/B0GV1GX1F7) | direct |
 | 2026-12-15 | [$6,999.00](https://www.amazon.com/dp/B0GV1GX1F7) | direct |
 | 2026-12-14 | [$6,999.00](https://www.amazon.com/dp/B0GV1GX1F7) | direct |
@@ -3018,23 +3075,24 @@ Low $6,999.00 · High $7,699.99 · 30 entries
 | 2026-11-20 | [$7,699.99](https://www.amazon.com/dp/B0H4HYD6PX) | direct |
 | 2026-11-19 | [$7,699.99](https://www.amazon.com/dp/B0H4HYD6PX) | direct |
 | 2026-11-18 | [$6,999.00](https://www.amazon.com/dp/B0GYZYQC19) | direct |
-| 2026-11-17 | [$6,999.00](https://www.amazon.com/dp/B0GYZYQC19) | direct |
 
 ##### MacBook Pro 16 M5 Max 128GB — Apple (Certified Refurbished) (refurbished)
-Low $5,949.00 · High $8,629.00 · 4 entries
+Low $5,949.00 · High $8,629.00 · 5 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$6,799.00](https://www.apple.com/shop/product/g1myfll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-16 | [$5,949.00](https://www.apple.com/shop/product/g1myell/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-10 | [$8,629.00](https://www.apple.com/shop/product/g1my9ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver) | direct |
 | 2026-11-25 | [$6,799.00](https://www.apple.com/shop/product/g1myfll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-11-19 | [$8,499.00](https://www.apple.com/shop/product/g1mygll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 
 ##### MacBook Pro 16 M5 Max 128GB — eBay (new)
-Low $5,799.00 · High $6,600.00 · 29 entries
+Low $5,799.00 · High $6,600.00 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$6,210.00](https://www.ebay.com/itm/227610055525) | direct |
 | 2026-12-16 | [$6,210.00](https://www.ebay.com/itm/227610055525) | direct |
 | 2026-12-15 | [$6,210.00](https://www.ebay.com/itm/227610055525) | direct |
 | 2026-12-14 | [$6,250.00](https://www.ebay.com/itm/227610055525) | direct |
@@ -3077,10 +3135,11 @@ Low $5,653.47 · High $5,769.00 · 5 entries
 | 2026-11-27 | [$5,653.47](https://www.ebay.com/itm/128214474626) | direct |
 
 ##### MacBook Pro 16 M5 Max 128GB — eBay (used)
-Low $5,299.00 · High $6,000.00 · 24 entries
+Low $5,299.00 · High $6,000.00 · 25 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$5,750.00](https://www.ebay.com/itm/147730189888) | direct |
 | 2026-12-16 | [$5,750.00](https://www.ebay.com/itm/147730189888) | direct |
 | 2026-12-15 | [$5,900.00](https://www.ebay.com/itm/366881484615) | direct |
 | 2026-12-14 | [$5,990.00](https://www.ebay.com/itm/227644004565) | direct |
@@ -3126,10 +3185,11 @@ Low $4,496.50 · High $4,941.00 · 5 entries
 | 2026-11-18 | [$4,496.50](https://www.amazon.com/dp/B0GR1G6V6H) | direct |
 
 ##### MacBook Pro 16 M5 Max 48GB — Apple (Certified Refurbished) (refurbished)
-Low $4,249.00 · High $4,249.00 · 30 entries
+Low $4,249.00 · High $4,249.00 · 31 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-16 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-15 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-14 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
@@ -3159,13 +3219,13 @@ Low $4,249.00 · High $4,249.00 · 30 entries
 | 2026-11-20 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-11-19 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-11-18 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
-| 2026-11-17 | [$4,249.00](https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 
 ##### MacBook Pro 16 M5 Max 64GB — Amazon (third-party seller) (new)
-Low $5,299.00 · High $5,799.99 · 18 entries
+Low $5,299.00 · High $5,799.99 · 19 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$5,499.00](https://www.amazon.com/dp/B0GV53HBZ5) | direct |
 | 2026-12-16 | [$5,799.99](https://www.amazon.com/dp/B0HS24RGVZ) | direct |
 | 2026-12-15 | [$5,799.99](https://www.amazon.com/dp/B0HS24RGVZ) | direct |
 | 2026-12-14 | [$5,799.99](https://www.amazon.com/dp/B0HS24RGVZ) | direct |
@@ -3186,10 +3246,11 @@ Low $5,299.00 · High $5,799.99 · 18 entries
 | 2026-11-22 | [$5,799.99](https://www.amazon.com/dp/B0HS24RGVZ) | direct |
 
 ##### MacBook Pro 16 M5 Max 64GB — Apple (Certified Refurbished) (refurbished)
-Low $4,589.00 · High $5,569.00 · 7 entries
+Low $4,589.00 · High $5,569.00 · 8 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,719.00](https://www.apple.com/shop/product/g1n24ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-16 | [$4,589.00](https://www.apple.com/shop/product/g1mybll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-09 | [$5,569.00](https://www.apple.com/shop/product/g1n25ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-03 | [$5,569.00](https://www.apple.com/shop/product/g1n25ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
@@ -3199,10 +3260,11 @@ Low $4,589.00 · High $5,569.00 · 7 entries
 | 2026-11-19 | [$4,589.00](https://www.apple.com/shop/product/g1mybll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver) | direct |
 
 ##### MacBook Pro 16 M5 Max 64GB — eBay (new)
-Low $4,549.99 · High $4,759.50 · 29 entries
+Low $4,549.99 · High $4,759.50 · 30 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,659.00](https://www.ebay.com/itm/128256176634) | direct |
 | 2026-12-16 | [$4,759.50](https://www.ebay.com/itm/127952390214) | direct |
 | 2026-12-15 | [$4,759.50](https://www.ebay.com/itm/127952390214) | direct |
 | 2026-12-14 | [$4,759.50](https://www.ebay.com/itm/127952390214) | direct |
@@ -3260,10 +3322,11 @@ Low $3,999.00 · High $4,499.10 · 20 entries
 | 2026-11-20 | [$4,399.95](https://www.ebay.com/itm/147371684774) | direct |
 
 ##### MacBook Pro 16 M5 Max 64GB — eBay (used)
-Low $3,999.00 · High $4,699.00 · 9 entries
+Low $3,999.00 · High $4,699.00 · 10 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,499.99](https://www.ebay.com/itm/237218226855) | direct |
 | 2026-12-16 | [$4,499.99](https://www.ebay.com/itm/237218226855) | direct |
 | 2026-12-15 | [$4,499.99](https://www.ebay.com/itm/237218226855) | direct |
 | 2026-12-14 | [$4,499.99](https://www.ebay.com/itm/237218226855) | direct |
@@ -3282,10 +3345,11 @@ Low $3,559.99 · High $3,559.99 · 1 entry
 | 2026-12-09 | [$3,559.99](https://www.amazon.com/dp/B0GR11PFM2) | direct |
 
 ##### MacBook Pro 16 M5 Pro 48GB — Amazon (third-party seller) (new)
-Low $4,099.00 · High $4,099.00 · 13 entries
+Low $4,099.00 · High $4,099.00 · 14 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,099.00](https://www.amazon.com/dp/B0GV5ZCZ44) | direct |
 | 2026-12-16 | [$4,099.00](https://www.amazon.com/dp/B0GV5ZCZ44) | direct |
 | 2026-12-15 | [$4,099.00](https://www.amazon.com/dp/B0GV5ZCZ44) | direct |
 | 2026-12-14 | [$4,099.00](https://www.amazon.com/dp/B0GV5ZCZ44) | direct |
@@ -3301,10 +3365,11 @@ Low $4,099.00 · High $4,099.00 · 13 entries
 | 2026-11-20 | [$4,099.00](https://www.amazon.com/dp/B0GV5ZCZ44) | direct |
 
 ##### MacBook Pro 16 M5 Pro 48GB — Apple (Certified Refurbished) (refurbished)
-Low $3,059.00 · High $3,189.00 · 12 entries
+Low $3,059.00 · High $3,189.00 · 13 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,059.00](https://www.apple.com/shop/product/fge64ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-16 | [$3,059.00](https://www.apple.com/shop/product/fge64ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) | direct |
 | 2026-12-09 | [$3,059.00](https://www.apple.com/shop/product/fgec4ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black) | direct |
 | 2026-12-03 | [$3,059.00](https://www.apple.com/shop/product/fge64ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) | direct |
@@ -3319,10 +3384,11 @@ Low $3,059.00 · High $3,189.00 · 12 entries
 | 2026-11-17 | [$3,059.00](https://www.apple.com/shop/product/fgec4ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black) | direct |
 
 ##### MacBook Pro 16 M5 Pro 64GB — Amazon (third-party seller) (new)
-Low $3,999.00 · High $4,599.00 · 23 entries
+Low $3,999.00 · High $4,599.00 · 24 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$4,599.00](https://www.amazon.com/dp/B0H7Z68CLL) | direct |
 | 2026-12-16 | [$3,999.00](https://www.amazon.com/dp/B0GYZWRQMH) | direct |
 | 2026-12-15 | [$4,599.00](https://www.amazon.com/dp/B0H7Z68CLL) | direct |
 | 2026-12-14 | [$4,599.00](https://www.amazon.com/dp/B0H7Z68CLL) | direct |
@@ -3348,10 +3414,11 @@ Low $3,999.00 · High $4,599.00 · 23 entries
 | 2026-11-17 | [$4,599.00](https://www.amazon.com/dp/B0H7Z68CLL) | direct |
 
 ##### MacBook Pro 16 M5 Pro 64GB — Apple (Certified Refurbished) (refurbished)
-Low $3,529.00 · High $3,949.00 · 3 entries
+Low $3,529.00 · High $3,949.00 · 4 entries
 
 | Date | Price | Basis |
 |---|--:|---|
+| 2026-12-17 | [$3,949.00](https://www.apple.com/shop/product/g1n08ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
 | 2026-12-16 | [$3,819.00](https://www.apple.com/shop/product/g1mw3ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Silver) | direct |
 | 2026-11-25 | [$3,949.00](https://www.apple.com/shop/product/g1mw8ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver) | direct |
 | 2026-11-19 | [$3,529.00](https://www.apple.com/shop/product/g1n07ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black) | direct |
