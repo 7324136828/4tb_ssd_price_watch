@@ -3164,3 +3164,58 @@ date,category,item,spec,store,condition,price_usd,basis,source_date,url
 2027-01-01,macbook,MacBook Pro 16 M5 Pro 48GB,"48GB RAM, 2TB SSD, 18C CPU/20C GPU",Amazon (third-party seller),new,4099.00,direct,2027-01-01,https://www.amazon.com/dp/B0GV5ZCZ44
 2027-01-01,macbook,MacBook Pro 16 M5 Pro 64GB,"64GB RAM, 1TB SSD, 18C CPU/20C GPU",Amazon (third-party seller),new,4599.00,direct,2027-01-01,https://www.amazon.com/dp/B0H7Z68CLL
 2027-01-01,egpu,Razer Core X V2,"Enclosure, TB5, No PSU",Amazon,new,329.99,reported (TrackPin),2026-12-06,https://trackpin.co/p/B0FFQFDZWX
+2027-01-02,ram,Crucial CT64G56C46S5,1x64GB DDR5-5600 CL46,Amazon (third-party seller),new,1505.88,direct,2027-01-02,https://www.amazon.com/dp/B0DSQWZ5G2
+2027-01-02,ram,G.Skill F5-5600S4645A64GX1-RS,1x64GB DDR5-5600 CL46,Amazon (third-party seller),new,2159.99,direct,2027-01-02,https://www.amazon.com/dp/B0G7RLK95V
+2027-01-02,nvidia_gpu,RTX 5090 (Gigabyte AORUS Xtreme WATERFORCE),32GB GDDR7,Amazon,new,7269.99,reported (videocardprices.com),2027-01-01,https://www.amazon.com/dp/B0DVCB114L
+2027-01-02,nvidia_gpu,RTX 5090 (Gigabyte Gaming OC),32GB GDDR7,eBay,used,4999.99,reported (videocardprices.com),2027-01-01,https://www.ebay.com/itm/960287895825
+2027-01-02,nvidia_gpu,RTX 5090 (GIGABYTE Gaming OC),32GB GDDR7,Newegg,new,7099.99,reported (videocardprices.com),2027-01-01,https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761?item=N82E16814932761
+2027-01-02,amd_gpu,RX 9070 XT (ASUS Prime OC),16GB GDDR6,Amazon,new,1045.00,reported (videocardprices.com),2027-01-01,https://www.amazon.com/dp/B0DRRMZDH6
+2027-01-02,amd_gpu,RX 9070 XT (ASUS PRIME),16GB GDDR6,eBay,used,999.00,reported (videocardprices.com),2027-01-01,https://www.ebay.com/itm/377646638106
+2027-01-02,amd_gpu,RX 9070 XT (ASUS PRIME OC),16GB GDDR6,Newegg,new,1045.00,reported (videocardprices.com),2027-01-01,https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?item=N82E16814126746
+2027-01-02,amd_gpu,RX 9070 (ASRock Challenger OC),16GB GDDR6,Amazon,new,999.90,reported (videocardprices.com),2027-01-01,https://www.amazon.com/dp/B0DTTKCTRD
+2027-01-02,amd_gpu,RX 9070 (XFX Swift OC Triple Fan),16GB GDDR6,eBay,used,850.00,reported (videocardprices.com),2027-01-01,https://www.ebay.com/itm/138009030923
+2027-01-02,amd_gpu,RX 9070 (ASUS PRIME),16GB GDDR6,Newegg,new,1019.99,reported (videocardprices.com),2027-01-01,https://www.newegg.com/asus-prime-rx9070-o16g-radeon-rx-9070-16gb-graphics-card-triple-fans/p/N82E16814126748?item=N82E16814126748
+2027-01-02,amd_gpu,RX 7900 XTX (ASRock Phantom Gaming OC),24GB GDDR6,Amazon,new,2245.00,reported (videocardprices.com),2027-01-01,https://www.amazon.com/dp/B0F6YRGX5Z
+2027-01-02,amd_gpu,RX 7900 XTX (ASRock Phantom Gaming Raytracing),24GB GDDR6,eBay,used,1250.00,reported (videocardprices.com),2027-01-01,https://www.ebay.com/itm/860275804200
+2027-01-02,ram,Crucial CT64G56C46S5,1x64GB DDR5-5600 CL46,eBay,new,729.00,direct,2027-01-02,https://www.ebay.com/itm/377783318601
+2027-01-02,ram,Crucial CT64G56C46S5,1x64GB DDR5-5600 CL46,eBay,used,1199.00,direct,2027-01-02,https://www.ebay.com/itm/257925962919
+2027-01-02,macbook,MacBook Pro 14 M2 Max 64GB,"64GB RAM, 2TB SSD",eBay,new,3500.00,direct,2027-01-02,https://www.ebay.com/itm/375011618605
+2027-01-02,macbook,MacBook Pro 14 M2 Max 64GB,"64GB RAM, 1TB SSD",eBay,used,1754.99,direct,2027-01-02,https://www.ebay.com/itm/307335196559
+2027-01-02,macbook,MacBook Pro 14 M2 Max 96GB,"96GB RAM, 512GB SSD",eBay,new,3299.74,direct,2027-01-02,https://www.ebay.com/itm/227398467227
+2027-01-02,macbook,MacBook Pro 14 M2 Max 96GB,"96GB RAM, 8TB SSD",eBay,used,3298.89,direct,2027-01-02,https://www.ebay.com/itm/327503849175
+2027-01-02,macbook,MacBook Pro 16 M2 Max 64GB,"64GB RAM, 1TB SSD",eBay,used,1794.99,direct,2027-01-02,https://www.ebay.com/itm/900086487857
+2027-01-02,macbook,MacBook Pro 16 M2 Max 96GB,"96GB RAM, 4TB SSD",eBay,used,3199.00,direct,2027-01-02,https://www.ebay.com/itm/206798281226
+2027-01-02,macbook,MacBook Pro 14 M3 Max 64GB,"64GB RAM, 2TB SSD",eBay,new,3599.99,direct,2027-01-02,https://www.ebay.com/itm/236127680110
+2027-01-02,macbook,MacBook Pro 14 M3 Max 64GB,"64GB RAM, 2TB SSD",eBay,used,2329.99,direct,2027-01-02,https://www.ebay.com/itm/227685237741
+2027-01-02,macbook,MacBook Pro 14 M3 Max 128GB,"128GB RAM, 1TB SSD",eBay,used,3799.00,direct,2027-01-02,https://www.ebay.com/itm/960304730873
+2027-01-02,macbook,MacBook Pro 16 M3 Max 64GB,"64GB RAM, 512GB SSD",eBay,used,2499.99,direct,2027-01-02,https://www.ebay.com/itm/307287309323
+2027-01-02,macbook,MacBook Pro 16 M3 Max 96GB,"96GB RAM, 1TB SSD",eBay,used,3990.00,direct,2027-01-02,https://www.ebay.com/itm/277060197180
+2027-01-02,macbook,MacBook Pro 16 M3 Max 128GB,"128GB RAM, 8TB SSD",eBay,refurbished,4399.00,direct,2027-01-02,https://www.ebay.com/itm/336972404836
+2027-01-02,macbook,MacBook Pro 14 M4 Max 64GB,"64GB RAM, 1TB SSD",eBay,refurbished,3050.10,direct,2027-01-02,https://www.ebay.com/itm/237082123940
+2027-01-02,macbook,MacBook Pro 14 M4 Max 128GB,"128GB RAM, 2TB SSD",eBay,used,4700.00,direct,2027-01-02,https://www.ebay.com/itm/880246405862
+2027-01-02,macbook,MacBook Pro 16 M4 Max 64GB,"64GB RAM, 2TB SSD",eBay,used,3500.00,direct,2027-01-02,https://www.ebay.com/itm/820481185756
+2027-01-02,macbook,MacBook Pro 16 M4 Max 128GB,"128GB RAM, 1TB SSD",eBay,used,4944.99,direct,2027-01-02,https://www.ebay.com/itm/900193050170
+2027-01-02,macbook,MacBook Pro 14 M5 Max 64GB,"64GB RAM, 2TB SSD",eBay,new,5999.99,direct,2027-01-02,https://www.ebay.com/itm/307212063187
+2027-01-02,macbook,MacBook Pro 14 M5 Max 64GB,"64GB RAM, 2TB SSD",eBay,used,4399.99,direct,2027-01-02,https://www.ebay.com/itm/147739462131
+2027-01-02,macbook,MacBook Pro 14 M5 Max 128GB,"128GB RAM, 4TB SSD",eBay,new,7599.00,direct,2027-01-02,https://www.ebay.com/itm/880034667493
+2027-01-02,macbook,MacBook Pro 14 M5 Max 128GB,"128GB RAM, 2TB SSD",eBay,used,6159.00,direct,2027-01-02,https://www.ebay.com/itm/880023866326
+2027-01-02,macbook,MacBook Pro 16 M5 Max 64GB,"64GB RAM, 2TB SSD",eBay,new,4759.50,direct,2027-01-02,https://www.ebay.com/itm/127952390214
+2027-01-02,macbook,MacBook Pro 16 M5 Max 64GB,"64GB RAM, 2TB SSD",eBay,used,4999.00,direct,2027-01-02,https://www.ebay.com/itm/206805252549
+2027-01-02,macbook,MacBook Pro 16 M5 Max 128GB,"128GB RAM, 2TB SSD",eBay,new,6500.00,direct,2027-01-02,https://www.ebay.com/itm/227683716604
+2027-01-02,macbook,MacBook Pro 16 M5 Max 128GB,"128GB RAM, 2TB SSD",eBay,used,5990.00,direct,2027-01-02,https://www.ebay.com/itm/227644004565
+2027-01-02,macbook,MacBook Pro 14 M4 Pro 48GB,"48GB RAM, 2TB SSD, 14C CPU/20C GPU",Apple (Certified Refurbished),refurbished,3269.00,direct,2027-01-02,https://www.apple.com/shop/product/g1ff9ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black
+2027-01-02,macbook,MacBook Pro 14 M5 Max 48GB,"48GB RAM, 2TB SSD, 18C CPU/40C GPU",Apple (Certified Refurbished),refurbished,3989.00,direct,2027-01-02,https://www.apple.com/shop/product/g1mnell/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black
+2027-01-02,macbook,MacBook Pro 14 M5 Pro 48GB,"48GB RAM, 2TB SSD, 18C CPU/20C GPU",Apple (Certified Refurbished),refurbished,3359.00,direct,2027-01-02,https://www.apple.com/shop/product/g1mj3ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver
+2027-01-02,macbook,MacBook Pro 16 M4 Pro 48GB,"48GB RAM, 4TB SSD, 14C CPU/20C GPU",Apple (Certified Refurbished),refurbished,4249.00,direct,2027-01-02,https://www.apple.com/shop/product/g1fu5ll/a/refurbished-16-inch-macbook-pro-apple-m4-pro-chip-with-14%E2%80%91core-cpu-and-20%E2%80%91core-gpu-space-black
+2027-01-02,macbook,MacBook Pro 16 M5 Max 48GB,"48GB RAM, 2TB SSD, 18C CPU/40C GPU",Apple (Certified Refurbished),refurbished,4249.00,direct,2027-01-02,https://www.apple.com/shop/product/fge94ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Silver
+2027-01-02,macbook,MacBook Pro 14 M5 Max 128GB,"128GB RAM, 2TB SSD, 18C CPU/40C GPU",Amazon (third-party seller),new,6699.00,direct,2027-01-02,https://www.amazon.com/dp/B0GZ4SQXGD
+2027-01-02,macbook,MacBook Pro 14 M5 Max 64GB,"64GB RAM, 2TB SSD, 18C CPU/40C GPU",Amazon (third-party seller),new,5099.00,direct,2027-01-02,https://www.amazon.com/dp/B0GV55S6Y2
+2027-01-02,macbook,MacBook Pro 14 M5 Pro 48GB,"48GB RAM, 1TB SSD, 15C CPU/16C GPU",Amazon (third-party seller),new,3599.00,direct,2027-01-02,https://www.amazon.com/dp/B0H4FDN7Y4
+2027-01-02,macbook,MacBook Pro 16 M1 Max 64GB,"64GB RAM, 1TB SSD",Amazon (third-party seller),refurbished,1544.40,direct,2027-01-02,https://www.amazon.com/dp/B0CGMN3YNL
+2027-01-02,macbook,MacBook Pro 16 M2 Max 64GB,"64GB RAM, 1TB SSD",Amazon (third-party seller),refurbished,2100.00,direct,2027-01-02,https://www.amazon.com/dp/B0FHP6C3BL
+2027-01-02,macbook,MacBook Pro 16 M4 Max 48GB,"48GB RAM, 1TB SSD, 16C CPU/40C GPU",Amazon (third-party seller),new,3099.95,direct,2027-01-02,https://www.amazon.com/dp/B0GSHHBP4M
+2027-01-02,macbook,MacBook Pro 16 M4 Pro 48GB,"48GB RAM, 512GB SSD",Amazon (third-party seller),refurbished,2299.99,direct,2027-01-02,https://www.amazon.com/dp/B0DSFNC8GQ
+2027-01-02,macbook,MacBook Pro 16 M5 Max 128GB,"128GB RAM, 2TB SSD, 18C CPU/40C GPU",Amazon (third-party seller),new,6999.00,direct,2027-01-02,https://www.amazon.com/dp/B0GV1GX1F7
+2027-01-02,macbook,MacBook Pro 16 M5 Max 64GB,"64GB RAM, 2TB SSD",Amazon (third-party seller),new,5799.99,direct,2027-01-02,https://www.amazon.com/dp/B0HS24RGVZ
+2027-01-02,macbook,MacBook Pro 16 M5 Pro 48GB,"48GB RAM, 2TB SSD, 18C CPU/20C GPU",Amazon (third-party seller),new,4099.00,direct,2027-01-02,https://www.amazon.com/dp/B0GV5ZCZ44
+2027-01-02,macbook,MacBook Pro 16 M5 Pro 64GB,"64GB RAM, 1TB SSD, 18C CPU/20C GPU",Amazon (third-party seller),new,4599.00,direct,2027-01-02,https://www.amazon.com/dp/B0H7Z68CLL
